@@ -7,8 +7,8 @@ export interface Track { id: string; title: string; artist: string; album: strin
 export type Repeat = 'off' | 'all' | 'one';
 export interface Now { i: number; on: boolean; load: boolean; err: boolean; t: number; dur: number; vol: number; mute: boolean; shuffle: boolean; repeat: Repeat }
 export const TRACKS = list as Track[];
-/** Alamat berkas di playlist relatif terhadap private/ (isi lengkap) atau assets/ (isi publik). */
-const at = __FULL__.music ? own : file;
+/** Alamat berkas di playlist relatif terhadap private/ (isi lengkap di komputer sendiri) atau assets/ (isi publik, termasuk lagu yang sudah berizin). */
+const at = __FULL__.music && !__FULL__.licensed ? own : file;
 /** Gambar bundar di permukaan CD. Isi lengkap memakai olahan sampul aslinya (tools/disc-art.py); bila belum dibuat, sampul aslinya langsung. */
 export const face = (t: Track) => at(t.disc ?? t.cover);
 /** Urutan acak yang dimulai dari lagu sekarang, tanpa mengulang sebelum semua terputar. */

@@ -16,7 +16,7 @@ test('P3.1 layar kunci bersih: tanpa Skip, tanpa petunjuk klik, tanpa label wall
 });
 test('P3.1 diam di layar kunci selama tidak digulir, gulir pertama langsung bergerak', async ({ page }) => {
   await page.goto('/'); await page.waitForTimeout(700); expect(await page.evaluate(() => scrollY)).toBe(0); await page.waitForTimeout(8000); await expect(page.locator('.open')).toHaveAttribute('data-stage', 'lock');
-  const w = () => page.locator('.ocard').evaluate((e) => e.getBoundingClientRect().width), a = await w(); await page.mouse.move(700, 450); await page.mouse.wheel(0, 100); await page.waitForTimeout(350); expect(await w()).toBeGreaterThan(a + 4);
+  const w = () => page.locator('.ocard').evaluate((e: HTMLElement) => parseFloat(getComputedStyle(e).translate.split(' ')[1])), a = await w(); await page.mouse.move(700, 450); await page.mouse.wheel(0, 100); await page.waitForTimeout(350); expect(await w()).toBeLessThan(a - 2); // notifikasi sudah datang sendiri; gulir pertama langsung mengangkatnya
 });
 test('P3.1 dari awal sampai katalog hanya dengan roda gulir', async ({ page }) => {
   await page.goto('/'); await page.waitForTimeout(500); await page.mouse.move(700, 450); const log: string[] = [];

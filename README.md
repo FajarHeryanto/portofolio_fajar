@@ -30,6 +30,34 @@ Di **Settings > Pages**, Source harus **GitHub Actions** dan Custom domain `faja
 | Sertifikat | `src/content/certificates.json` |
 | Lagu | `src/content/music.json` |
 
-Repo ini publik. Jangan masukkan CV lengkap, nomor telepon, atau berkas lagu.
+Repo ini publik. Jangan masukkan CV lengkap, nomor telepon, atau berkas lagu yang belum berizin.
 
-Lagu diputar dari cuplikan resmi yang dialirkan dari Apple. Tautan Apple Music dan keterangan sumbernya harus tetap tampil.
+## Isi lengkap di komputer sendiri
+
+Ikon Dock, sampul, dan lagu kiriman disimpan di `private/`, yang tidak pernah masuk Git:
+
+```
+private/playlist.json
+private/dock/{messages,notes,music,terminal,photos}.webp
+private/music/audio/*.mp3
+private/music/covers/*.webp
+```
+
+```bash
+npm run dev:local                               # server dev, isi lengkap
+npm run build:local && npm run preview:local    # hasil build, isi lengkap (dist-local)
+```
+
+`npm run dev` memakai isi lengkap bila `private/` ada, dan isi publik bila tidak ada. Berkas yang kurang disebut di terminal. Jangan unggah `dist-local`.
+
+## Izin aset
+
+Selama izinnya belum tercatat, `npm run build:release` memakai ikon dan sampul pengganti serta cuplikan resmi Apple 30 detik, dan mengatakannya di terminal. Tautan Apple Music dan keterangan sumbernya harus tetap tampil di mode itu.
+
+Setelah izinnya benar-benar ada:
+
+1. Di `assets-licensed.json`, ubah `approved` menjadi `true` dan isi `evidence` (pemberi izin, tanggal, nomor lisensi) untuk setiap berkas dalam kelompoknya: 5 ikon, atau 7 lagu beserta 7 sampul.
+2. Salin berkasnya dari `private/` ke `assets-licensed/` dengan jalur yang sama, misalnya `assets-licensed/music/audio/02-dear-god.mp3`.
+3. Jalankan `npm run rights`, lalu `npm run build:release`.
+
+Rilis lalu memakai ikon, sampul, dan lagu penuh itu tanpa mengubah kode. Berkas yang belum disetujui atau isinya berbeda ditolak oleh build, audit, dan CI. Rinciannya di `docs/ASSET_REGISTER.md`.

@@ -16,3 +16,5 @@ private
 *.m4a
 *.mp3
 !assets-source/demo/*.mp3
+# hanya lagu yang izinnya tercatat di assets-licensed.json; diperiksa lagi oleh CI lewat tools/rights.mjs --repo
+!assets-licensed/music/audio/*.mp3

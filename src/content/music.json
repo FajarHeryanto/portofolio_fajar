@@ -1,9 +1,9 @@
 [
+ {"id": "die-with-a-smile", "title": "Die With a Smile", "artist": "Lady Gaga & Bruno Mars", "album": "Die With a Smile - Single", "year": 2024, "cover": "cd/die-with-a-smile.webp", "apple": 1762656732, "link": "https://music.apple.com/us/song/die-with-a-smile/1762656732"},
  {"id": "dear-god", "title": "Dear God", "artist": "Avenged Sevenfold", "album": "Avenged Sevenfold", "year": 2007, "cover": "cd/dear-god.webp", "apple": 266614220, "link": "https://music.apple.com/us/song/dear-god/266614220"},
  {"id": "end-of-beginning", "title": "End of Beginning", "artist": "Djo", "album": "DECIDE", "year": 2022, "cover": "cd/end-of-beginning.webp", "apple": 1632448108, "link": "https://music.apple.com/us/song/end-of-beginning/1632448108"},
- {"id": "birds-of-a-feather", "title": "Birds of a Feather", "artist": "Billie Eilish", "album": "HIT ME HARD AND SOFT", "year": 2024, "cover": "cd/birds-of-a-feather.webp", "apple": 1739659142, "link": "https://music.apple.com/us/song/birds-of-a-feather/1739659142"},
+ {"id": "birds-of-a-feather", "title": "BIRDS OF A FEATHER", "artist": "Billie Eilish", "album": "HIT ME HARD AND SOFT", "year": 2024, "cover": "cd/birds-of-a-feather.webp", "apple": 1739659142, "link": "https://music.apple.com/us/song/birds-of-a-feather/1739659142"},
  {"id": "so-far-away", "title": "So Far Away", "artist": "Avenged Sevenfold", "album": "Nightmare", "year": 2010, "cover": "cd/so-far-away.webp", "apple": 379320629, "link": "https://music.apple.com/us/song/so-far-away/379320629"},
- {"id": "die-with-a-smile", "title": "Die With a Smile", "artist": "Lady Gaga & Bruno Mars", "album": "Die With a Smile - Single", "year": 2024, "cover": "cd/die-with-a-smile.webp", "apple": 1762656732, "link": "https://music.apple.com/us/song/die-with-a-smile/1762656732"},
  {"id": "heat-waves", "title": "Heat Waves", "artist": "Glass Animals", "album": "Dreamland", "year": 2020, "cover": "cd/heat-waves.webp", "apple": 1508562516, "link": "https://music.apple.com/us/song/heat-waves/1508562516"},
  {"id": "the-reason", "title": "The Reason", "artist": "Hoobastank", "album": "The Reason", "year": 2003, "cover": "cd/the-reason.webp", "apple": 1692115427, "link": "https://music.apple.com/us/song/the-reason/1692115427"}
 ]

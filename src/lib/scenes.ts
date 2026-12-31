@@ -1,6 +1,7 @@
 import { asset } from './asset';
 import { boxOf, css, div, EASE, flatBox, heroBits, tileSkin, type Box } from './fx';
 import { plan } from './intro';
+import { ARRIVE, type Note } from './note';
 import { Tape } from './tape';
 /** Tiga peralihan besar halaman, masing-masing satu pita. Satuannya milidetik saat diputar tombol, dan sekadar jarak saat digulir. */
 const $ = <T extends HTMLElement>(s: string, r: ParentNode = document) => r.querySelector<T>(s);
@@ -21,27 +22,32 @@ function suck(tp: Tape, at: number, bits: Element[], to: Box) {
   d.forEach(({ el, dx, dy, l, s }) => tp.play(at, el, [{ translate: '0 0', scale: s, opacity: 1, rotate: '0deg' }, { opacity: 1, offset: 0.55 }, { translate: `${dx}px ${dy}px`, scale: 0.12 * s, rotate: `${dx > 0 ? 24 : -24}deg`, opacity: 0 }], { duration: 330, delay: (l / max) * 130, easing: EASE.in }));
 }
 /** Layar kunci, notifikasi, percakapan, lalu hero. 1000 = satu tinggi layar gulir. */
-export function openTape(root: HTMLElement, layer: HTMLElement): Tape {
+export function openTape(root: HTMLElement, layer: HTMLElement, note: Note): Tape {
   const tp = new Tape(), q = (s: string) => $(s, root), p = plan(innerWidth, innerHeight, q('.omsg')?.offsetWidth ?? 240), wall = $('.wall'), av = q('.oav'), card = q('.ocard'), memo = $('.memoji')!;
   Object.assign(q('.ohead')!.style, { top: `${p.head.y + p.head.h + 9}px` }); Object.assign(q('.oreply')!.style, { top: `${p.replyY}px`, right: `${p.col.x}px` }); Object.assign(q('.otyping')!.style, css(p.typing));
   const msg = (m: { x: number; y: number; s: number }) => ({ translate: `${m.x}px ${m.y}px`, scale: `${m.s}` }), fade = (at: number, s: string, a: number, b: number, duration: number) => tp.play(at, q(s), [{ opacity: a }, { opacity: b }], { duration });
-  // 1. notifikasi tumbuh dari avatar
-  tp.play(0, av, [css(p.tile, `${p.tile.w * 0.27}px`), css(p.face, `${p.face.w / 2}px`)], { duration: 440, easing: EASE.io });
-  tp.play(0, card, [{ ...css(p.tile, `${p.tile.w * 0.27}px`), opacity: 0 }, { opacity: 1, offset: 0.25 }, { ...css(p.card, '25px'), opacity: 1 }], { duration: 440, easing: EASE.io });
-  for (const s of ['.osender', '.owhen', '.obadge']) fade(300, s, 0, 1, 140); tp.play(0, q('.omsg'), [msg(p.msg), msg(p.msg)], { duration: 1 }); fade(310, '.omsg', 0, 1, 140);
-  // 2. kartu menjadi gelembung, layar kunci tergulung ke atas
-  const T = 600, D = 480, roll = [{ transform: 'translateY(0)', borderRadius: '0px' }, { borderRadius: '0 0 38px 38px', offset: 0.18 }, { transform: 'translateY(-102%)', borderRadius: '0 0 38px 38px' }], m = { duration: D, easing: EASE.io };
-  tp.play(T, wall, roll, m); tp.play(T, q('.olock'), roll, m); tp.play(T, av, [css(p.face, `${p.face.w / 2}px`), css(p.head, `${p.head.w / 2}px`)], m); tp.play(T, card, [css(p.card, '25px'), css(p.bubble, '22px 22px 22px 7px')], m); tp.play(T, q('.omsg'), [msg(p.msg), msg(p.line)], m);
-  fade(T + 80, '.ofill', 0, 1, 280); for (const s of ['.osender', '.owhen', '.obadge']) fade(T, s, 1, 0, 90);
+  const hold = q('.onote')!, R = `${p.r}px`; for (const [k, v] of [['--npad', p.pad], ['--ntx', p.tx], ['--ntop', p.top], ['--nlh', p.lh]] as const) hold.style.setProperty(k, `${v}px`); hold.style.transformOrigin = `${innerWidth / 2}px ${p.card.y + p.card.h / 2}px`;
+  // 1. gulir pertama langsung mengangkat notifikasi (0 sampai T), lalu 2. kartu menjadi gelembung sementara layar kunci tergulung ke atas. Satu klip per benda, jadi tidak ada sambungan di tengah jalan.
+  const T = 600, D = 480, L = Math.round(innerHeight * 0.05), up = <P extends { y: number }>(b: P) => ({ ...b, y: b.y - L }), k1 = 'cubic-bezier(.45,.2,.8,.75)', k2 = 'cubic-bezier(.4,.22,.2,1)', on = { offset: T / (T + D), easing: k2 }, whole = { duration: T + D };
+  tp.play(0, av, [{ ...css(p.face, `${p.face.w / 2}px`), easing: k1 }, { ...css(up(p.face), `${p.face.w / 2}px`), ...on }, css(p.head, `${p.head.w / 2}px`)], whole);
+  tp.play(0, card, [{ ...css(p.card, R), easing: k1 }, { ...css(up(p.card), R), ...on }, css(p.bubble, '22px 22px 22px 7px')], whole);
+  tp.play(0, q('.omsg'), [{ ...msg(p.msg), easing: k1 }, { ...msg(up(p.msg)), ...on }, msg(p.line)], whole);
+  const roll = [{ transform: 'translateY(0)', borderRadius: '0px' }, { borderRadius: '0 0 38px 38px', offset: 0.18 }, { transform: 'translateY(-102%)', borderRadius: '0 0 38px 38px' }], m = { duration: D, easing: EASE.io };
+  tp.play(T, wall, roll, m); tp.play(T, q('.olock'), roll, m);
+  fade(T + 50, '.ofill', 0, 1, 300); for (const s of ['.osender', '.owhen', '.obadge']) fade(T - 40, s, 1, 0, 170);
   tp.play(T + 400, q('.ohead'), [{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { duration: 160, easing: EASE.out });
   // 3. jawaban dan "sedang mengetik"
-  const pop = (at: number, s: string) => tp.play(at, q(s), [{ opacity: 0, transform: 'translateY(14px) scale(.4)' }, { opacity: 1, offset: 0.35 }, { opacity: 1, transform: 'none' }], { duration: 170, easing: EASE.soft });
+  const pop = (at: number, s: string) => tp.play(at, q(s), [{ opacity: 0, transform: 'translateY(16px) scale(.62)' }, { opacity: 1, offset: 0.4 }, { opacity: 1, transform: 'none' }], { duration: 180, easing: EASE.soft });
   pop(1130, '.oreply'); pop(1310, '.otyping');
   // 4. "sedang mengetik" menjadi Memoji, jawabannya adalah hero
   const H = 1500; for (const [s, x, y] of [['.ocard', -14, -16], ['.omsg', -14, -16], ['.ohead', 0, -26], ['.oav', 0, -26], ['.oreply', 12, -10]] as const) tp.play(H, q(s), [{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translate(${x}px,${y}px)` }], { duration: 130, easing: EASE.in });
   fade(H, '.otyping', 1, 0, 20); hide(tp, [memo]);
   const fly = morph(tp, H, layer, p.typing, flatBox(memo), { r0: '22px', r1: `${memo.offsetHeight * 0.264}px`, skins: [div('skin grey'), memoSkin()], dur: 300, turn: [0, 5] }); vis(fly, false); tp.cue(H, () => vis(fly, true), () => vis(fly, false)); tp.cue(H + 300, () => { vis(memo, true); vis(fly, false); }, () => { vis(memo, false); vis(fly, true); });
-  reveal(tp, H + 110); tp.on(() => layer.replaceChildren()); return tp;
+  reveal(tp, H + 110); tp.on(() => layer.replaceChildren());
+  // kedatangan: avatar di tengah layar turun dan melebar menjadi notifikasi. Hanya titik awalnya yang ditulis; titik akhirnya adalah posisi pita gulir saat itu juga, jadi menggulir lebih awal pun tidak membuat loncatan.
+  const from: Keyframe[] = [{ ...css(p.tile, `${p.tile.w * 0.27}px`), offset: 0 }], ms = ARRIVE.ms, go = (el: Element | null, f: Keyframe[], o: KeyframeAnimationOptions = {}) => el!.animate(f, { duration: ms, fill: 'both', easing: EASE.soft, ...o }), late = (s: string, from: number) => go(q(s), [{ opacity: 0 }, { opacity: 0, offset: from }, { opacity: 1, offset: from + 0.2 }, { opacity: 1 }], { easing: 'linear' });
+  note.attach(hold, tp, () => [go(av, from), go(card, from), go(card, [{ opacity: 0 }, { opacity: 0, offset: 0.03 }, { opacity: 1, offset: 0.16 }, { opacity: 1 }], { easing: 'linear' }), late('.osender', 0.22), late('.omsg', 0.27), late('.owhen', 0.32), late('.obadge', 0.3), go(q('.obadge'), [{ scale: 0.3 }, { scale: 0.3, offset: 0.3 }, { scale: 1 }], { easing: 'linear' })]);
+  return tp;
 }
 /** Hero muncul bertahap: kata tajam dari kabur, dua tombol jatuh dari atas, stiker menempel, lalu ajakan dan navigasi. */
 function reveal(tp: Tape, at: number) {

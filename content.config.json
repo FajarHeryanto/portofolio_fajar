@@ -5,14 +5,15 @@
     "contact": ["email", "linkedin", "github", "instagram"]
   },
   "release": {
-    "music": "titles",
+    "music": "licensed",
     "cv": "summary",
     "contact": ["email", "linkedin", "github", "instagram"],
-    "icons": "original"
+    "icons": "licensed"
   },
   "local": {
     "music": "full",
     "cv": "full",
-    "contact": ["email", "linkedin", "github", "instagram"]
+    "contact": ["email", "linkedin", "github", "instagram"],
+    "icons": "own"
   }
 }

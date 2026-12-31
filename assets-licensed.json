@@ -1,0 +1,149 @@
+{
+ "note": "Izin publikasi per berkas. Ubah approved menjadi true hanya bila izinnya benar-benar ada, dan isi evidence dengan bukti (nama pemberi izin, tanggal, nomor lisensi). Berkasnya lalu disalin ke assets-licensed/ dengan jalur yang sama. Lihat README, bagian Izin aset.",
+ "icons": [
+  {
+   "file": "dock/messages.webp",
+   "sha256": "0e9ad8953b0fdcc3a3d3edcb4e8574cfa7e50b13c85d265b5f6fbfa746a764a9",
+   "approved": false,
+   "evidence": null
+  },
+  {
+   "file": "dock/notes.webp",
+   "sha256": "88f3302486e590c4306330e97e38de09be1f6c6996135a6c6d0fc4281d7a5704",
+   "approved": false,
+   "evidence": null
+  },
+  {
+   "file": "dock/music.webp",
+   "sha256": "371a2db38d9bdf821fc7c3aac6a0694e02829255d7e59ac6f15304af8ad74024",
+   "approved": false,
+   "evidence": null
+  },
+  {
+   "file": "dock/terminal.webp",
+   "sha256": "26488448335fe24be6730daccac1d5b0ede4783e580fb38977d6b62171a0196e",
+   "approved": false,
+   "evidence": null
+  },
+  {
+   "file": "dock/photos.webp",
+   "sha256": "af3ae3e0bef3a04413f935fcaf640e30a186008ff54bc4b2841e97f1ffb8adbf",
+   "approved": false,
+   "evidence": null
+  }
+ ],
+ "music": [
+  {
+   "id": "die-with-a-smile",
+   "audio": {
+    "file": "music/audio/01-die-with-a-smile.mp3",
+    "duration": 289.463,
+    "sha256": "d7efbd0dc2dd50540a32790b4ab97f963e59302b7c0fa231b8147d24fc7486cd",
+    "approved": false,
+    "evidence": null
+   },
+   "cover": {
+    "file": "music/covers/01-die-with-a-smile.webp",
+    "sha256": "c6e262f8e08aa8455960da0a531591e8ddbf75eab91fb3188554245095654600",
+    "approved": false,
+    "evidence": null
+   }
+  },
+  {
+   "id": "dear-god",
+   "audio": {
+    "file": "music/audio/02-dear-god.mp3",
+    "duration": 282.88,
+    "sha256": "764b1ae539ed89130665d4a4c3274431bf49c1ea409e90f6709255c3d61aec0b",
+    "approved": false,
+    "evidence": null
+   },
+   "cover": {
+    "file": "music/covers/02-dear-god.webp",
+    "sha256": "3608f39820a3fa398f71fdaafd84211ecbf3a9b14bfb54a56d0a9952269cd474",
+    "approved": false,
+    "evidence": null
+   }
+  },
+  {
+   "id": "end-of-beginning",
+   "audio": {
+    "file": "music/audio/03-end-of-beginning.mp3",
+    "duration": 159.399,
+    "sha256": "89d08fa9c8a4a72e030b1462a5dfe64fd517993d6346890809a77e6a6a18624b",
+    "approved": false,
+    "evidence": null
+   },
+   "cover": {
+    "file": "music/covers/03-end-of-beginning.webp",
+    "sha256": "daab91cfca811dce65525f7d119de76cef285fa073a6081e5605e07a2c4249d4",
+    "approved": false,
+    "evidence": null
+   }
+  },
+  {
+   "id": "birds-of-a-feather",
+   "audio": {
+    "file": "music/audio/04-birds-of-a-feather.mp3",
+    "duration": 210.432,
+    "sha256": "3b481d1fcb7c8fdc2178c99c65dbfd37cf5f578d8f942c90a254920a5f7c9caa",
+    "approved": false,
+    "evidence": null
+   },
+   "cover": {
+    "file": "music/covers/04-birds-of-a-feather.webp",
+    "sha256": "d8d4894d1c802aa944a215420a3dfd2742221c3e447298bfb5e5d857a9486439",
+    "approved": false,
+    "evidence": null
+   }
+  },
+  {
+   "id": "so-far-away",
+   "audio": {
+    "file": "music/audio/05-so-far-away.mp3",
+    "duration": 327.009,
+    "sha256": "0ee267bf65583257aadc393fc02d752d1574107394dd0945e50b661a61075f9b",
+    "approved": false,
+    "evidence": null
+   },
+   "cover": {
+    "file": "music/covers/05-so-far-away.webp",
+    "sha256": "71c829e64272a2de6caf2d6239c1604eb0e5515d8736cfd447e25d0479355a8c",
+    "approved": false,
+    "evidence": null
+   }
+  },
+  {
+   "id": "heat-waves",
+   "audio": {
+    "file": "music/audio/06-heat-waves.mp3",
+    "duration": 235.128,
+    "sha256": "f423bbe80edbe3f5f987d8563051e78fd77489ffeb9920b2800e8e5bc0fcf871",
+    "approved": false,
+    "evidence": null
+   },
+   "cover": {
+    "file": "music/covers/06-heat-waves.webp",
+    "sha256": "255fe77d79ca650667d11cd6e735b7a9df5de574fca6932efb05170751fe8136",
+    "approved": false,
+    "evidence": null
+   }
+  },
+  {
+   "id": "the-reason",
+   "audio": {
+    "file": "music/audio/07-the-reason.mp3",
+    "duration": 231.312,
+    "sha256": "8934f723aa3f5f5145eda855cab52c3a578d39db1afe6ea31c0ddf582eeb74f2",
+    "approved": false,
+    "evidence": null
+   },
+   "cover": {
+    "file": "music/covers/07-the-reason.webp",
+    "sha256": "18779d547ba17cc436becb3bb18aeb19db0f62cdbb44199b30ff138b5ee50dd8",
+    "approved": false,
+    "evidence": null
+   }
+  }
+ ]
+}

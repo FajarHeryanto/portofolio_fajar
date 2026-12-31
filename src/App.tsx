@@ -176,7 +176,7 @@ export function App() {
         peekFirst: () => { void open('work').then(() => goCase(projects[0])); }, flash }} />
       <Notch />
       <div className="fx" ref={fx} aria-hidden="true" />
-      {intro && <Opening stage={intro} api={opening} layer={fx} go={() => trip.glide(REST.hero, 4600)} />}
+      {intro && <Opening stage={intro} api={opening} layer={fx} go={() => trip.glide(REST.hero, 4600)} refit={() => { if (trip.still) trip.redo(); return trip.still; }} />}
       {peek && <QuickLook key={peek.shot?.id ?? peek.p.id} peek={peek} close={hide} openCase={(p) => goCase(p, document.querySelector('.ql .thumb'))} />}
       <div className="toast" role="status" data-on={!!toast}>{toast}</div>
       <CursorLabel />

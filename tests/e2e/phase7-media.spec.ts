@@ -4,8 +4,8 @@ import { existsSync, readFileSync } from 'node:fs';
 /** Lagu dan sampul asli pada isi lengkap. LOCAL=1 menguji build:local; dengan BASE=<alamat> bisa juga menguji `npm run dev`. */
 interface Track { title: string; artist: string; album: string; year: number; src: string; cover: string; duration: number }
 const OWN = !!process.env.LOCAL && existsSync('private/playlist.json'), list = OWN ? JSON.parse(readFileSync('private/playlist.json', 'utf8')) as Track[] : [], errors: string[] = [];
-/** Permukaan CD adalah olahan bundar dari sampul aslinya, dengan nama berkas yang sama (tools/disc-art.py). */
-const disc = (t: Track) => t.cover.replace('/covers/', '/discs/');
+/** Permukaan CD adalah sampul aslinya, dipotong bundar oleh CSS. */
+const disc = (t: Track) => t.cover;
 const sha = (b: Buffer) => createHash('sha256').update(b).digest('hex'), time = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 test.use({ locale: 'en-US', timezoneId: 'Asia/Jakarta' }); test.skip(!OWN, 'butuh folder private');
 test.beforeEach(async ({ page }) => { errors.length = 0; page.on('pageerror', (e) => errors.push(String(e))); page.on('console', (m) => m.type() === 'error' && errors.push(m.text())); page.on('response', (r) => r.status() >= 400 && errors.push(`${r.status()} ${r.url()}`));
@@ -34,7 +34,7 @@ for (const theme of ['light', 'dark'] as const) test(`P7 tujuh lagu asli, ${them
 });
 test('P7 Genie: lagu dan sampul asli tetap ikut saat jendela dikecilkan lalu dibuka lagi', async ({ page }) => {
   await page.goto('/#work'); await expect(page.locator('.w-work')).toBeVisible(); await page.waitForTimeout(900); await page.click('[data-app=music]'); await still(page); await page.getByRole('button', { name: 'Next song' }).click(); await page.click('.mplay'); await expect.poll(async () => (await snd(page)).t).toBeGreaterThan(.3); const a = (await snd(page)).t;
-  await page.locator('.w-music .ly').click(); await still(page); await expect(page.locator('.wg.np > strong')).toHaveText('End of Beginning'); await page.click('[data-app=music]'); await still(page); await expect(page.locator('.minfo h3')).toHaveText('End of Beginning'); expect((await pics(page, '.cd[data-cur=true] .dface img')).src).toContain('03-end-of-beginning.webp'); const b = await snd(page); expect(b.t).toBeGreaterThan(a); expect(b).toMatchObject({ n: 1, on: 1 });
+  await page.locator('.w-music .ly').click(); await still(page); await expect(page.locator('.wg.np > strong')).toHaveText('Dear God'); await page.click('[data-app=music]'); await still(page); await expect(page.locator('.minfo h3')).toHaveText('Dear God'); expect((await pics(page, '.cd[data-cur=true] .dface img')).src).toContain('02-dear-god.webp'); const b = await snd(page); expect(b.t).toBeGreaterThan(a); expect(b).toMatchObject({ n: 1, on: 1 });
 });
 test.describe('ponsel', () => { test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
   test('P7 ponsel: tujuh lagu asli dengan sampul dan durasinya', async ({ page }) => {

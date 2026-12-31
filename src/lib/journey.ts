@@ -58,6 +58,7 @@ export class Journey {
   glide(p: number, ms: number) { this.auto = { a: this.pos, b: p, t: 0, ms }; this.go(); }
   cancel = () => { this.auto = null; };
   get gliding() { return !!this.auto; }
+  get still() { return !this.raf && !this.auto && !this.held; }
   scrolled = () => {
     const y = scrollY; if (Math.abs(y - this.want) <= 1.5) return; this.want = -99; const t = Math.max(0, Math.min(this.max, y / this.unit));
     if (this.held) { this.to = t; if (!this.h.user()) return; } this.auto = null; this.to = t; this.go();
