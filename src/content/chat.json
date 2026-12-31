@@ -1,0 +1,24 @@
+{
+ "is_live_chat": false,
+ "opening": [
+  {
+   "from": "fajar",
+   "text": {
+    "id": "Halo! Selamat datang di portofolio saya.",
+    "en": "Hey! Welcome to my portfolio."
+   }
+  },
+  {
+   "from": "visitor",
+   "text": {
+    "id": "Terima kasih! Siapa ini?",
+    "en": "Thanks! Who's this?"
+   }
+  },
+  {
+   "from": "fajar",
+   "typing": true,
+   "becomes": "hero"
+  }
+ ]
+}

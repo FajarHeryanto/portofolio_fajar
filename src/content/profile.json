@@ -1,0 +1,204 @@
+{
+ "name": "Fajar Heryanto Saputra",
+ "short_name": "Fajar",
+ "headline": {
+  "id": "Mahasiswa Informatika Universitas Gunadarma",
+  "en": "Informatics student at Gunadarma University"
+ },
+ "about": {
+  "id": "Saya belajar membangun aplikasi, menjaganya tetap aman, dan bekerja dengan database SQL.",
+  "en": "I am learning to build apps, keep them secure and work with SQL databases."
+ },
+ "focus": [
+  {
+   "id": "Pengembangan aplikasi",
+   "en": "Development"
+  },
+  {
+   "id": "Keamanan siber",
+   "en": "Cybersecurity"
+  },
+  {
+   "id": "Database SQL",
+   "en": "SQL databases"
+  }
+ ],
+ "location": {
+  "label": {
+   "id": "Depok, Indonesia",
+   "en": "Depok, Indonesia"
+  }
+ },
+ "experience": [
+  {
+   "id": "alfamart",
+   "kind": "work",
+   "role": {
+    "id": "Crew Toko",
+    "en": "Store Crew"
+   },
+   "organization": {
+    "id": "Alfamart",
+    "en": "Alfamart"
+   },
+   "from": "2025-04",
+   "to": "2025-09",
+   "points": [
+    {
+     "id": "Mengoperasikan sistem Point of Sale (POS) dan memproses transaksi harian.",
+     "en": "Operated the point-of-sale system and processed daily transactions."
+    },
+    {
+     "id": "Memantau stok dan mencatat inventaris lewat sistem digital toko.",
+     "en": "Monitored stock and recorded inventory in the store's digital system."
+    },
+    {
+     "id": "Berkoordinasi dengan tim untuk operasional harian, kebutuhan pelanggan, dan layanan sesuai SOP.",
+     "en": "Worked with the team on daily operations and customer needs, in line with SOPs."
+    }
+   ]
+  },
+  {
+   "id": "pkkmb",
+   "kind": "organization",
+   "role": {
+    "id": "Anggota Divisi Penanggung Jawab Kelompok",
+    "en": "Group Coordinator Division Member"
+   },
+   "organization": {
+    "id": "PKKMB FTI Universitas Gunadarma",
+    "en": "PKKMB FTI, Gunadarma University"
+   },
+   "from": "2026",
+   "to": "2026",
+   "points": [
+    {
+     "id": "Mendampingi dan mengoordinasikan kelompok mahasiswa baru selama orientasi.",
+     "en": "Guided and coordinated groups of new students during orientation."
+    },
+    {
+     "id": "Menyampaikan informasi tugas, tata tertib, dan jadwal dari panitia.",
+     "en": "Passed on tasks, rules and schedules from the committee."
+    },
+    {
+     "id": "Membantu mahasiswa baru beradaptasi dengan lingkungan akademik fakultas.",
+     "en": "Helped new students settle into academic life at the faculty."
+    }
+   ]
+  }
+ ],
+ "education": [
+  {
+   "id": "gunadarma",
+   "institution": {
+    "id": "Universitas Gunadarma",
+    "en": "Gunadarma University"
+   },
+   "program": {
+    "id": "S1 Informatika",
+    "en": "Bachelor of Informatics"
+   },
+   "from": "2025",
+   "to": "2029",
+   "expected": true
+  },
+  {
+   "id": "smk",
+   "institution": {
+    "id": "SMK Al Wahyu, Jakarta Timur",
+    "en": "SMK Al Wahyu, East Jakarta"
+   },
+   "program": {
+    "id": "Multimedia",
+    "en": "Multimedia"
+   },
+   "from": null,
+   "to": "2024",
+   "expected": false
+  }
+ ],
+ "skills": [
+  {
+   "id": "programming",
+   "label": {
+    "id": "Pemrograman dan database",
+    "en": "Programming and databases"
+   },
+   "items": {
+    "id": [
+     "HTML",
+     "CSS",
+     "Java",
+     "MySQL"
+    ],
+    "en": [
+     "HTML",
+     "CSS",
+     "Java",
+     "MySQL"
+    ]
+   }
+  },
+  {
+   "id": "design",
+   "label": {
+    "id": "Desain grafis",
+    "en": "Graphic design"
+   },
+   "items": {
+    "id": [
+     "Adobe Photoshop",
+     "Adobe Illustrator",
+     "Figma",
+     "Canva"
+    ],
+    "en": [
+     "Adobe Photoshop",
+     "Adobe Illustrator",
+     "Figma",
+     "Canva"
+    ]
+   }
+  },
+  {
+   "id": "office",
+   "label": {
+    "id": "Perkantoran",
+    "en": "Office"
+   },
+   "items": {
+    "id": [
+     "Microsoft Excel",
+     "Microsoft Word"
+    ],
+    "en": [
+     "Microsoft Excel",
+     "Microsoft Word"
+    ]
+   }
+  },
+  {
+   "id": "languages",
+   "label": {
+    "id": "Bahasa",
+    "en": "Languages"
+   },
+   "items": {
+    "id": [
+     "Indonesia",
+     "Inggris"
+    ],
+    "en": [
+     "Indonesian",
+     "English"
+    ]
+   }
+  }
+ ],
+ "contact": {
+  "email": "fajarheryantosaputra@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/fajar-heryanto-saputra-321022388/",
+  "github": "https://github.com/FajarHeryanto",
+  "instagram": "https://www.instagram.com/kan_fajar/"
+ }
+}

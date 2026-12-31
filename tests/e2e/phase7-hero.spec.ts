@@ -1,0 +1,15 @@
+import { expect, test } from '@playwright/test';
+/** Kalimat About: empat kartu harus duduk di tengah tinggi huruf, tegak, dan berjarak rata. Angka dalam em. */
+test.beforeEach(({ page }) => page.addInitScript(() => { try { sessionStorage.setItem('fp.intro', 'seen'); } catch { /* about:blank */ } }));
+for (const [w, h] of [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [390, 844], [360, 800], [844, 390], [932, 430]]) for (const locale of ['en-US', 'id-ID']) test.describe(`${w}x${h} ${locale}`, () => { test.use({ viewport: { width: w, height: h }, locale });
+  test(`P7 kartu dalam kalimat lurus dengan teks, ${w}x${h} ${locale}`, async ({ page }) => {
+    await page.goto('/#about'); await page.waitForTimeout(1300); let y = await page.evaluate(() => scrollY / innerHeight); for (let i = 0; i < 60 && await page.locator('.abfoot').getAttribute('data-on') !== 'true'; i++) { y += .05; await page.evaluate((v) => scrollTo(0, v * innerHeight), y); await page.waitForTimeout(40); } await page.waitForTimeout(1400);
+    const r = await page.evaluate(() => { const box = (e: Element) => e.getBoundingClientRect(), fs = parseFloat(getComputedStyle(document.querySelector('.abtext')!).fontSize), words = [...document.querySelectorAll('.abw')].map(box).filter((b) => b.width), mid = (b: DOMRect) => (b.top + b.bottom) / 2;
+      const all = [...document.querySelectorAll('.abw, .abt')].map(box).filter((b) => b.width), lines = [...new Set(words.map((b) => Math.round(mid(b))))], gaps: number[] = [];
+      for (const l of lines) { const on = all.filter((b) => Math.abs(mid(b) - l) < fs * .4).sort((a, b) => a.left - b.left); on.slice(1).forEach((b, i) => gaps.push((b.left - on[i].right) / fs)); }
+      const tiles = [...document.querySelectorAll('.abt')].map((t) => { const T = box(t), L = words.find((b) => Math.abs(mid(b) - mid(T)) < fs * .5)!; /* garis dasar Inter .3638em di bawah tengah kotak kata; tengah optis huruf .32em di atas garis dasar */ return { k: t.classList[1], off: (mid(T) - (mid(L) + (.3638 - .32) * fs)) / fs, h: T.height / fs, tegak: new DOMMatrix(getComputedStyle(t).transform).b === 0 }; });
+      const q = document.querySelector('.sql')!, c = [...q.querySelectorAll('.sqb > *')].map(box).filter((b) => b.height), foot = [...document.querySelectorAll('.abfoot > *')].map(box);
+      return { tiles, card: ((Math.min(...c.map((b) => b.top)) + Math.max(...c.map((b) => b.bottom))) / 2 - mid(box(q))) / fs, gaps, wide: all.every((b) => b.left >= 0 && b.right <= innerWidth), foot: foot.every((b) => b.left >= 0 && b.right <= innerWidth + .5), low: Math.max(...all.map((b) => b.bottom)) <= Math.min(...foot.map((b) => b.top)) }; });
+    expect(r.tiles.map((t) => t.k).sort()).toEqual(['fold', 'sql', 'tog', 'wx']); for (const t of r.tiles) { expect(Math.abs(t.off), `${t.k} meleset ${t.off.toFixed(3)}em`).toBeLessThan(.03); expect(t.tegak, t.k).toBe(true); } expect(Math.abs(r.card)).toBeLessThan(.04);
+    expect(Math.min(...r.gaps)).toBeGreaterThan(.2); expect(Math.max(...r.gaps)).toBeLessThan(.36); expect(r).toMatchObject({ wide: true, foot: true, low: true });
+  }); });

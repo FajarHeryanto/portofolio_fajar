@@ -1,8 +1,18 @@
-node_modules/
-dist/
-.astro/
-.vercel/
+node_modules
+dist
+dist-*
+test-results
+artifacts
+*.tsbuildinfo
+.DS_Store
+
+# jangan pernah masuk repo publik
+private
+*LOCAL-ONLY*
 .env
 .env.*
-!.env.example
-.DS_Store
+*.pdf
+*.zip
+*.m4a
+*.mp3
+!assets-source/demo/*.mp3

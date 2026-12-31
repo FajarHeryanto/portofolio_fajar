@@ -1,0 +1,207 @@
+{
+ "nexora-dashboard": {
+  "w": 1440,
+  "h": 900,
+  "kind": "screen"
+ },
+ "nexora-inventory": {
+  "w": 1440,
+  "h": 900,
+  "kind": "screen"
+ },
+ "nexora-purchase-order": {
+  "w": 1440,
+  "h": 900,
+  "kind": "screen"
+ },
+ "nexora-sales-order": {
+  "w": 1440,
+  "h": 900,
+  "kind": "screen"
+ },
+ "nexora-sign-in": {
+  "w": 1440,
+  "h": 900,
+  "kind": "screen"
+ },
+ "cinevault-now-playing": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "cinevault-movie-details": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "cinevault-seat-selection": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "cinevault-order-summary": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "cinevault-my-ticket": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "cinevault-sign-in": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "cinevault-sign-up": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "cinevault-core-components": {
+  "w": 390,
+  "h": 844,
+  "kind": "golden"
+ },
+ "tetes-01-login": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-02-code-accepted": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-03-employee-dashboard": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-04-location-selection": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-05-distance-rejected": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-06-mock-location-rejected": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-07-checkout-success": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-08-leave-form": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-09-leave-calendar": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-10-leave-conflict": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-11-leave-pending": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-12-attendance-history": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-13-hr-dashboard": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-14-hr-review": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "tetes-15-hr-approved": {
+  "w": 588,
+  "h": 1278,
+  "kind": "frame"
+ },
+ "vps-grafana": {
+  "w": 1440,
+  "h": 601,
+  "kind": "evidence"
+ },
+ "vps-uptime": {
+  "w": 1440,
+  "h": 705,
+  "kind": "evidence"
+ },
+ "vps-telegram": {
+  "w": 447,
+  "h": 260,
+  "kind": "evidence"
+ },
+ "pos-login": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "pos-cashier": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "pos-products": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "shop-home": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "shop-catalog": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "web-hero": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "web-menu": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "aniv-hero": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "aniv-gallery": {
+  "w": 1440,
+  "h": 900,
+  "kind": "local"
+ },
+ "mbg-terminal": {
+  "w": 1280,
+  "h": 800,
+  "kind": "local"
+ }
+}

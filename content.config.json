@@ -1,0 +1,18 @@
+{
+  "public": {
+    "music": "titles",
+    "cv": "summary",
+    "contact": ["email", "linkedin", "github", "instagram"]
+  },
+  "release": {
+    "music": "titles",
+    "cv": "summary",
+    "contact": ["email", "linkedin", "github", "instagram"],
+    "icons": "original"
+  },
+  "local": {
+    "music": "full",
+    "cv": "full",
+    "contact": ["email", "linkedin", "github", "instagram"]
+  }
+}

@@ -1,47 +1,35 @@
 # Portofolio Fajar Heryanto Saputra
 
-Situs satu halaman dengan satu dunia 3D yang mengikuti scroll, ditambah halaman biasa untuk tiap karya. Dibuat dengan Astro 7, TypeScript, dan Three.js.
+Portofolio interaktif bergaya macOS. Dibuat dengan React, TypeScript, dan Vite. Alamatnya https://fajarheryantosaputra.cv
 
-## Menjalankan di komputer
+## Menjalankan
 
-Perlu Node.js 22.23.4 atau lebih baru.
+Perlu Node.js 22.13 atau lebih baru.
 
-```sh
-npm install
-npm run dev      # http://localhost:4321
-npm run build    # memeriksa tipe, lalu membuat folder dist
-npm run preview  # melihat hasil build
+```bash
+npm ci
+npm run dev             # http://localhost:5173
+npm run build:release   # build publik ke dist-release, langsung diaudit
+npm run preview:release # melihat hasil build
+npm run lint
+npm test
 ```
 
-## Memasang di Vercel
+## Deployment
 
-1. Unggah folder ini ke repositori GitHub.
-2. Di Vercel pilih **Add New > Project**, lalu impor repositori itu. Pengaturan Astro terbaca otomatis.
-3. Tekan **Deploy**.
+Setiap push ke `main` menjalankan `.github/workflows/deploy.yml`: menolak berkas privat, lint, tes, build publik, audit, memeriksa aset, lalu mengirim `dist-release` ke GitHub Pages.
 
-Setelah domain final siap, tambahkan domain di pengaturan proyek Vercel, isi variabel `SITE_URL` dengan alamat lengkapnya, lalu deploy ulang.
-
-| Variabel | Isi |
-| --- | --- |
-| `SITE_URL` | Domain final, misalnya `https://nama-domain.com`. Kosong berarti memakai alamat Vercel |
-| `PUBLIC_INDEKS` | `ya` setelah karya contoh diganti. Selama kosong, situs meminta mesin pencari tidak menampilkannya |
+Di **Settings > Pages**, Source harus **GitHub Actions** dan Custom domain `fajarheryantosaputra.cv`. Berkas `CNAME` tidak diperlukan. Kalau domainnya berganti, ubah juga `SITE_URL` di workflow.
 
 ## Mengganti isi
 
-- **Nama, email, tautan, teks Tentang, keahlian:** `src/data/situs.ts`
-- **Karya:** satu berkas Markdown per karya di `src/content/karya`. Nama berkas menjadi alamatnya, misalnya `ruang-tenun.md` menjadi `/karya/ruang-tenun/`
-- **Gambar karya:** folder `src/assets/karya`, rasio 16:9, lebar minimal 1.600 px, tepat 4 gambar per karya
+| Isi | Berkas |
+|---|---|
+| Profil, kontak, pendidikan, pengalaman | `src/content/profile.json` |
+| Proyek dan studi kasus | `src/content/projects.json`, `src/content/cases.json` |
+| Sertifikat | `src/content/certificates.json` |
+| Lagu | `src/content/music.json` |
 
-Karya diurutkan menurut `urutan`, dan enam yang pertama tampil di adegan 3D. Hapus `contoh: true` untuk karya asli. `panel` berisi versi gambar tanpa tulisan untuk panel kaca dan boleh dihapus, sehingga gambar biasa yang dipakai. Isi `tautan` menampilkan tombol Buka situs.
+Repo ini publik. Jangan masukkan CV lengkap, nomor telepon, atau berkas lagu.
 
-Kalau judul atau teks bagian Masuk orbit berubah, sesuaikan di `src/pages/index.astro`. Gambar pratinjau tautan ada di `public/og.jpg`.
-
-## Susunan kode
-
-- `src/adegan`: seluruh dunia 3D. Warna temanya ada di `tema.js`
-- `src/skrip/utama.ts`: posisi scroll, jendela detail, dan kursor
-- `vercel.json`: header keamanan. Kalau menambah layanan luar seperti statistik, alamatnya perlu diizinkan di `Content-Security-Policy`
-
-## Catatan `npm audit`
-
-`npm audit` melaporkan celah pada `svgo` dan pustaka turunannya, yang dibawa oleh Astro. Pustaka itu hanya berjalan saat build dan tidak ikut terkirim ke pengunjung. Jangan jalankan `npm audit fix --force`, karena perintah itu menurunkan Astro ke versi 5. Perbarui Astro saat versi perbaikannya keluar.
+Lagu diputar dari cuplikan resmi yang dialirkan dari Apple. Tautan Apple Music dan keterangan sumbernya harus tetap tampil.

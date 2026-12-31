@@ -1,0 +1,279 @@
+[
+  {
+    "id": "ai-capabilities-and-limitations",
+    "title": "Claude Academy: AI capabilities and limitations",
+    "issuer": "Anthropic",
+    "issued": "2026-12-26",
+    "expires": null,
+    "type": "course_completion",
+    "topics_from_visible_screenshots": [
+      "LLM token prediction",
+      "Hallucinations and citation verification"
+    ],
+    "preview": null,
+    "image": "cert-ai-capabilities-and-limitations.webp",
+    "thumb": "thumb-ai-capabilities-and-limitations.webp",
+    "width": 846,
+    "height": 578,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "introduction-to-claude-cowork",
+    "title": "Claude Academy: Introduction to Claude Cowork",
+    "issuer": "Anthropic",
+    "issued": "2026-12-26",
+    "expires": null,
+    "type": "course_completion",
+    "topics_from_visible_screenshots": [
+      "Multi-step agentic workflows",
+      "Global vs project instructions",
+      "Skills and Plugins"
+    ],
+    "preview": null,
+    "image": "cert-introduction-to-claude-cowork.webp",
+    "thumb": "thumb-introduction-to-claude-cowork.webp",
+    "width": 845,
+    "height": 578,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "claude-101",
+    "title": "Claude Academy: Claude 101",
+    "issuer": "Anthropic",
+    "issued": "2026-12-26",
+    "expires": null,
+    "type": "course_completion",
+    "topics_from_visible_screenshots": [
+      "Effective prompting",
+      "Providing context"
+    ],
+    "preview": null,
+    "image": "cert-claude-101.webp",
+    "thumb": "thumb-claude-101.webp",
+    "width": 846,
+    "height": 578,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "ai-agents-fundamentals",
+    "title": "AI Agents Fundamentals",
+    "issuer": "Hugging Face",
+    "issued": "2026-12-25",
+    "expires": null,
+    "type": "unit_completion",
+    "topics_from_visible_screenshots": [
+      "Unit 1: Foundations of Agents",
+      "LLM reasoning",
+      "Tool use",
+      "ReAct cycle"
+    ],
+    "preview": null,
+    "image": "cert-ai-agents-fundamentals.webp",
+    "thumb": "thumb-ai-agents-fundamentals.webp",
+    "width": 624,
+    "height": 439,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "build-an-mcp-server",
+    "title": "Claude Academy: Build an MCP server",
+    "issuer": "Anthropic",
+    "issued": "2026-12-25",
+    "expires": null,
+    "type": "course_completion",
+    "topics_from_visible_screenshots": [
+      "MCP resources, tools, prompts, custom URIs",
+      "Python SDK"
+    ],
+    "preview": null,
+    "image": "cert-build-an-mcp-server.webp",
+    "thumb": "thumb-build-an-mcp-server.webp",
+    "width": 848,
+    "height": 578,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "building-with-claude-api",
+    "title": "Claude Academy: Building with the Claude API",
+    "issuer": "Anthropic",
+    "issued": "2026-12-25",
+    "expires": null,
+    "type": "course_completion",
+    "topics_from_visible_screenshots": [
+      "Messages API",
+      "Tool use",
+      "Prompt caching",
+      "Citations"
+    ],
+    "preview": null,
+    "image": "cert-building-with-claude-api.webp",
+    "thumb": "thumb-building-with-claude-api.webp",
+    "width": 843,
+    "height": 577,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "claude-code-in-action",
+    "title": "Claude Academy: Claude Code in action",
+    "issuer": "Anthropic",
+    "issued": "2026-12-25",
+    "expires": null,
+    "type": "course_completion",
+    "topics_from_visible_screenshots": [
+      "Long-session steering",
+      "Plan mode",
+      "Compaction",
+      "Rewind",
+      "Goals and loops"
+    ],
+    "preview": null,
+    "image": "cert-claude-code-in-action.webp",
+    "thumb": "thumb-claude-code-in-action.webp",
+    "width": 846,
+    "height": 579,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "ai-foundations",
+    "title": "AI Foundations",
+    "issuer": "OpenAI Academy",
+    "issued": "2026-12",
+    "expires": "2027-06",
+    "type": "digital_credential",
+    "topics_from_visible_screenshots": [
+      "Practical prompting",
+      "Source grounding",
+      "Iterative refinement",
+      "Human-in-the-loop verification"
+    ],
+    "preview": null,
+    "image": "cert-ai-foundations.webp",
+    "thumb": "thumb-ai-foundations.webp",
+    "width": 798,
+    "height": 723,
+    "partial": true,
+    "redacted": false
+  },
+  {
+    "id": "gemini-certified-student",
+    "title": "Gemini Certified Student - University",
+    "issuer": "Google for Education",
+    "issued": "2026-12-16",
+    "expires": "2029-12-16",
+    "type": "qualification",
+    "topics_from_visible_screenshots": [
+      "Basic knowledge, skills and competencies to use Google AI"
+    ],
+    "preview": null,
+    "image": "cert-gemini-certified-student.webp",
+    "thumb": "thumb-gemini-certified-student.webp",
+    "width": 844,
+    "height": 651,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "gdgoc-unite-and-ignite",
+    "title": "Info Session: Unite & Ignite: Powering Up the GDGoC UG Community",
+    "issuer": "Google Developer Group on Campus - Universitas Gunadarma",
+    "issued": "2025-11-22",
+    "expires": null,
+    "type": "participation",
+    "topics_from_visible_screenshots": [
+      "Info session participation"
+    ],
+    "preview": null,
+    "image": "cert-gdgoc-unite-and-ignite.webp",
+    "thumb": "thumb-gdgoc-unite-and-ignite.webp",
+    "width": 847,
+    "height": 595,
+    "partial": false,
+    "redacted": true
+  },
+  {
+    "id": "junior-graphic-design-operator",
+    "title": "Junior Graphic Design Operator (BNSP Certified)",
+    "issuer": "Badan Nasional Sertifikasi Profesi (BNSP)",
+    "issued": "2024-05-20",
+    "expires": "2027-05",
+    "type": "professional_competency_certificate",
+    "topics_from_visible_screenshots": [
+      "Graphic Designer",
+      "Junior Graphic Design Operator",
+      "Visual design",
+      "Graphic design"
+    ],
+    "preview": null,
+    "image": "cert-junior-graphic-design-operator.webp",
+    "thumb": "thumb-junior-graphic-design-operator.webp",
+    "width": 742,
+    "height": 734,
+    "partial": true,
+    "redacted": true
+  },
+  {
+    "id": "certified-cybersecurity-foundations",
+    "title": "Certified Cybersecurity Foundations (CORE)",
+    "issuer": "Hackviser",
+    "issued": "2026-12-09",
+    "expires": null,
+    "type": "foundational_certification",
+    "topics_from_visible_screenshots": [
+      "Cybersecurity foundations",
+      "Practical security exercises"
+    ],
+    "preview": null,
+    "image": "cert-certified-cybersecurity-foundations.webp",
+    "thumb": "thumb-certified-cybersecurity-foundations.webp",
+    "width": 847,
+    "height": 540,
+    "partial": false,
+    "redacted": true
+  },
+  {
+    "id": "cybersecurity-and-cloud-fundamentals",
+    "title": "Cybersecurity and Cloud Fundamentals 1.0",
+    "issuer": "Fortinet",
+    "issued": "2026-12-09",
+    "expires": null,
+    "type": "course_completion",
+    "topics_from_visible_screenshots": [
+      "Cybersecurity",
+      "Cloud fundamentals"
+    ],
+    "preview": null,
+    "image": "cert-cybersecurity-and-cloud-fundamentals.webp",
+    "thumb": "thumb-cybersecurity-and-cloud-fundamentals.webp",
+    "width": 843,
+    "height": 612,
+    "partial": false,
+    "redacted": false
+  },
+  {
+    "id": "introduction-to-iot",
+    "title": "Introduction to IoT",
+    "issuer": "Cisco",
+    "issued": "2026-10-03",
+    "expires": null,
+    "type": "digital_badge",
+    "topics_from_visible_screenshots": [
+      "Internet of Things",
+      "Digital Transformation",
+      "IoT fundamentals"
+    ],
+    "preview": null,
+    "image": "cert-introduction-to-iot.webp",
+    "thumb": "thumb-introduction-to-iot.webp",
+    "width": 341,
+    "height": 341,
+    "partial": false,
+    "redacted": false
+  }
+]

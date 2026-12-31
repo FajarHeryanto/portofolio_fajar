@@ -1,0 +1,1417 @@
+{
+ "nexora-erp": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Nexora ERP, prototipe interaktif untuk aktivitas harian sebuah bisnis: ringkasan, persediaan, pembelian, dan penjualan.",
+      "en": "Nexora ERP, an interactive prototype for the daily work of a business: overview, inventory, purchasing and sales."
+     }
+    },
+    {
+     "text": {
+      "id": "Semua angka di dalamnya fiktif.",
+      "en": "Every number in it is made up."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin mencoba satu antarmuka operasional yang tetap konsisten, dari dasbor sampai formulir pesanan.",
+      "en": "I wanted to try one operational interface that stays consistent, from the dashboard to the order form."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "nexora-dashboard",
+       "caption": {
+        "id": "Ringkasan bisnis",
+        "en": "Business overview"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "nexora-inventory",
+       "caption": {
+        "id": "Daftar persediaan",
+        "en": "Inventory list"
+       }
+      },
+      {
+       "id": "nexora-purchase-order",
+       "caption": {
+        "id": "Pesanan pembelian",
+        "en": "Purchase order"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "nexora-sales-order",
+       "caption": {
+        "id": "Detail pesanan penjualan",
+        "en": "Sales order details"
+       }
+      },
+      {
+       "id": "nexora-sign-in",
+       "caption": {
+        "id": "Halaman masuk",
+        "en": "Sign-in page"
+       }
+      }
+     ]
+    },
+    {
+     "video": {
+      "src": "nexora-walkthrough.mp4",
+      "caption": {
+       "id": "Rekaman prototipe, tanpa suara",
+       "en": "Prototype recording, no sound"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Lima halaman memakai satu sistem desain yang sama: grafik interaktif, tabel, dan validasi formulir.",
+      "en": "Five pages share one design system: interactive charts, tables and form validation."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "features",
+   "q": {
+    "id": "bisa apa saja?",
+    "en": "what can it do?"
+   },
+   "items": [
+    {
+     "list": [
+      {
+       "id": "KPI dan grafik dengan filter periode dan cabang",
+       "en": "KPIs and charts with period and branch filters"
+      },
+      {
+       "id": "Cari, saring, urutkan, dan ekspor persediaan ke CSV",
+       "en": "Search, filter, sort and export inventory to CSV"
+      },
+      {
+       "id": "Pesanan pembelian dengan perhitungan total",
+       "en": "Purchase orders with calculated totals"
+      },
+      {
+       "id": "Detail pesanan penjualan dan simulasi alurnya",
+       "en": "Sales order details with a simulated flow"
+      },
+      {
+       "id": "Tampilan berbeda menurut peran, masih simulasi",
+       "en": "Different views per role, still simulated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "status",
+   "q": {
+    "id": "sekarang sampai mana?",
+    "en": "where is it now?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Baru Fase 1. Belum ada backend, database, atau transaksi sungguhan, dan belum dirilis.",
+      "en": "Only Phase 1. There is no backend, database or real transaction yet, and it is not released."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Belum ada tautan publik. Rekaman di atas menunjukkan isinya.",
+      "en": "There is no public link yet. The recording above shows what is inside."
+     }
+    }
+   ]
+  }
+ ],
+ "cinevault": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "CineVault, aplikasi mobile untuk memesan tiket bioskop. Tampilannya gelap, dari katalog film sampai tiket QR.",
+      "en": "CineVault, a mobile app for booking cinema tickets. It has a dark interface, from the film catalogue to a QR ticket."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin membangun alur pemesanan yang utuh, bukan hanya katalognya.",
+      "en": "I wanted to build the whole booking flow, not just the catalogue."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "cinevault-now-playing",
+       "caption": {
+        "id": "Sedang tayang",
+        "en": "Now playing"
+       }
+      },
+      {
+       "id": "cinevault-movie-details",
+       "caption": {
+        "id": "Detail film",
+        "en": "Movie details"
+       }
+      },
+      {
+       "id": "cinevault-seat-selection",
+       "caption": {
+        "id": "Pilih kursi",
+        "en": "Seat selection"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "cinevault-order-summary",
+       "caption": {
+        "id": "Ringkasan pesanan",
+        "en": "Order summary"
+       }
+      },
+      {
+       "id": "cinevault-my-ticket",
+       "caption": {
+        "id": "Tiket saya",
+        "en": "My ticket"
+       }
+      },
+      {
+       "id": "cinevault-sign-in",
+       "caption": {
+        "id": "Masuk",
+        "en": "Sign in"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "cinevault-sign-up",
+       "caption": {
+        "id": "Daftar",
+        "en": "Sign up"
+       }
+      },
+      {
+       "id": "cinevault-core-components",
+       "caption": {
+        "id": "Komponen dasar",
+        "en": "Core components"
+       }
+      }
+     ]
+    },
+    {
+     "text": {
+      "id": "Gambar ini hasil golden test Flutter, bukan foto dari HP.",
+      "en": "These images come from Flutter golden tests, not from a phone."
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Kodenya dibagi per fitur. Kursi ditahan dan dikonfirmasi lewat transaksi Firestore, supaya satu kursi tidak terpesan dua kali.",
+      "en": "The code is split by feature. Seats are held and confirmed with Firestore transactions, so one seat is never booked twice."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "features",
+   "q": {
+    "id": "bisa apa saja?",
+    "en": "what can it do?"
+   },
+   "items": [
+    {
+     "list": [
+      {
+       "id": "Katalog film, jadwal, dan peta kursi",
+       "en": "Film catalogue, showtimes and seat maps"
+      },
+      {
+       "id": "Masuk, daftar, Google Sign-In, dan mode tamu",
+       "en": "Sign in, sign up, Google Sign-In and guest mode"
+      },
+      {
+       "id": "Penahanan kursi sementara",
+       "en": "Temporary seat holds"
+      },
+      {
+       "id": "Riwayat tiket dan kode QR",
+       "en": "Ticket history and QR codes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "limits",
+   "q": {
+    "id": "batasannya apa?",
+    "en": "what are its limits?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Pembayarannya masih simulasi. Versi iOS belum diperiksa.",
+      "en": "Payments are still simulated. The iOS version has not been checked."
+     }
+    }
+   ]
+  },
+  {
+   "key": "status",
+   "q": {
+    "id": "sekarang sampai mana?",
+    "en": "where is it now?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Sedang disiapkan untuk uji internal di Android. Belum dirilis ke publik.",
+      "en": "It is being prepared for internal testing on Android. It is not publicly released."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ],
+ "tetes-attendance": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Tetes, prototipe absensi karyawan untuk iPhone. Karyawan absen dengan lokasi dan selfie, lalu HRD meninjaunya.",
+      "en": "Tetes, an employee attendance prototype for iPhone. People check in with their location and a selfie, then HR reviews it."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin mencoba absensi berbasis lokasi dan pengajuan cuti di satu aplikasi.",
+      "en": "I wanted to try location-based attendance and leave requests in one app."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "tetes-01-login",
+       "caption": {
+        "id": "Masuk",
+        "en": "Log in"
+       }
+      },
+      {
+       "id": "tetes-02-code-accepted",
+       "caption": {
+        "id": "Kode diterima",
+        "en": "Code accepted"
+       }
+      },
+      {
+       "id": "tetes-03-employee-dashboard",
+       "caption": {
+        "id": "Dasbor karyawan",
+        "en": "Employee dashboard"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "tetes-04-location-selection",
+       "caption": {
+        "id": "Pilih lokasi simulasi",
+        "en": "Pick a demo location"
+       }
+      },
+      {
+       "id": "tetes-05-distance-rejected",
+       "caption": {
+        "id": "Di luar radius",
+        "en": "Outside the radius"
+       }
+      },
+      {
+       "id": "tetes-06-mock-location-rejected",
+       "caption": {
+        "id": "Lokasi palsu ditolak",
+        "en": "Fake location rejected"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "tetes-07-checkout-success",
+       "caption": {
+        "id": "Check-out berhasil",
+        "en": "Checked out"
+       }
+      },
+      {
+       "id": "tetes-08-leave-form",
+       "caption": {
+        "id": "Formulir cuti",
+        "en": "Leave form"
+       }
+      },
+      {
+       "id": "tetes-09-leave-calendar",
+       "caption": {
+        "id": "Pilih tanggal",
+        "en": "Pick the dates"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "tetes-10-leave-conflict",
+       "caption": {
+        "id": "Tanggal bentrok",
+        "en": "Overlapping dates"
+       }
+      },
+      {
+       "id": "tetes-11-leave-pending",
+       "caption": {
+        "id": "Menunggu persetujuan",
+        "en": "Waiting for approval"
+       }
+      },
+      {
+       "id": "tetes-12-attendance-history",
+       "caption": {
+        "id": "Riwayat absensi",
+        "en": "Attendance history"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "tetes-13-hr-dashboard",
+       "caption": {
+        "id": "Dasbor HRD",
+        "en": "HR dashboard"
+       }
+      },
+      {
+       "id": "tetes-14-hr-review",
+       "caption": {
+        "id": "Tinjauan HRD",
+        "en": "HR review"
+       }
+      },
+      {
+       "id": "tetes-15-hr-approved",
+       "caption": {
+        "id": "Keputusan HRD",
+        "en": "HR decision"
+       }
+      }
+     ]
+    },
+    {
+     "text": {
+      "id": "Semuanya cuplikan dari video demo, dengan data contoh.",
+      "en": "All of these are frames from a demo video, with sample data."
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Aturannya dipisah dari tampilan. Data disimpan di HP, dan animasi cairnya memakai fragment shader.",
+      "en": "The rules are kept apart from the screens. Data stays on the phone, and the liquid animation runs on a fragment shader."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "features",
+   "q": {
+    "id": "bisa apa saja?",
+    "en": "what can it do?"
+   },
+   "items": [
+    {
+     "list": [
+      {
+       "id": "Cek radius kantor dan akurasi GPS",
+       "en": "Office radius and GPS accuracy checks"
+      },
+      {
+       "id": "Selfie saat check-in",
+       "en": "Selfie on check-in"
+      },
+      {
+       "id": "Menolak lokasi yang ditandai palsu",
+       "en": "Rejects locations flagged as fake"
+      },
+      {
+       "id": "Izin, cuti, sakit, dan persetujuan HRD",
+       "en": "Personal leave, annual leave, sick days and HR approval"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "limits",
+   "q": {
+    "id": "batasannya apa?",
+    "en": "what are its limits?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Deteksi lokasi palsunya belum sempurna, dan GPS serta kameranya belum diperiksa di iPhone sungguhan.",
+      "en": "Fake location detection is not perfect, and the GPS and camera have not been checked on a physical iPhone."
+     }
+    }
+   ]
+  },
+  {
+   "key": "status",
+   "q": {
+    "id": "sekarang sampai mana?",
+    "en": "where is it now?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Masih prototipe dengan data lokal dan akun demo. Backend baru direncanakan.",
+      "en": "Still a prototype with local data and demo accounts. The backend is only planned."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ],
+ "vps-monitoring": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Dokumentasi rangkaian alat untuk memantau VPS: kondisi server, status layanan, dan notifikasi saat ada yang mati.",
+      "en": "Documentation of a toolset for watching a VPS: server health, service status and alerts when something goes down."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin melihat kondisi server dan layanannya dari satu tempat.",
+      "en": "I wanted to see the server and its services from one place."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "vps-grafana",
+       "caption": {
+        "id": "Dasbor Grafana",
+        "en": "Grafana dashboard"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "vps-uptime",
+       "caption": {
+        "id": "Status layanan di Uptime Kuma",
+        "en": "Service status in Uptime Kuma"
+       }
+      },
+      {
+       "id": "vps-telegram",
+       "caption": {
+        "id": "Notifikasi Telegram",
+        "en": "Telegram alerts"
+       }
+      }
+     ]
+    },
+    {
+     "text": {
+      "id": "Nama node, akun, dan chat lain sudah disamarkan.",
+      "en": "Node names, accounts and other chats are hidden."
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Node Exporter dan Prometheus mengumpulkan metrik, Grafana menampilkannya, dan Uptime Kuma mengirim kabar lewat Telegram.",
+      "en": "Node Exporter and Prometheus collect metrics, Grafana shows them, and Uptime Kuma sends alerts through Telegram."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "features",
+   "q": {
+    "id": "bisa apa saja?",
+    "en": "what can it do?"
+   },
+   "items": [
+    {
+     "list": [
+      {
+       "id": "Grafik CPU, RAM, disk, dan jaringan",
+       "en": "CPU, RAM, disk and network charts"
+      },
+      {
+       "id": "Riwayat gangguan tiap layanan",
+       "en": "Incident history for each service"
+      },
+      {
+       "id": "Pesan saat layanan mati dan pulih",
+       "en": "Messages when a service goes down and recovers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "limits",
+   "q": {
+    "id": "batasannya apa?",
+    "en": "what are its limits?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Repositorinya berisi README dan tangkapan layar. Berkas konfigurasinya belum disertakan.",
+      "en": "The repository holds a README and screenshots. The configuration files are not included."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ],
+ "pos-system": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Sistem kasir berbasis web untuk tugas kuliah. API-nya memakai Go, perhitungannya C, dan laporannya COBOL.",
+      "en": "A web point of sale for a university project. The API is written in Go, the calculations in C and the reports in COBOL."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin tahu bagaimana tiga bahasa bisa bekerja di satu alur penjualan.",
+      "en": "I wanted to find out how three languages can work in one sales flow."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "pos-cashier",
+       "caption": {
+        "id": "Halaman kasir",
+        "en": "Cashier page"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "pos-products",
+       "caption": {
+        "id": "Katalog produk",
+        "en": "Product catalogue"
+       }
+      },
+      {
+       "id": "pos-login",
+       "caption": {
+        "id": "Halaman masuk",
+        "en": "Sign-in page"
+       }
+      }
+     ]
+    },
+    {
+     "text": {
+      "id": "Saya jalankan tampilan webnya secara lokal dengan daftar produk contoh.",
+      "en": "I ran the web interface locally with a sample product list."
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Go menulis transaksi ke CSV, C menghitungnya, lalu COBOL menyusun laporan. Varian lokal memakai SQLite, varian web memakai PostgreSQL.",
+      "en": "Go writes transactions to CSV, C processes them, then COBOL prepares the report. The local variant uses SQLite, the web variant PostgreSQL."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "features",
+   "q": {
+    "id": "bisa apa saja?",
+    "en": "what can it do?"
+   },
+   "items": [
+    {
+     "list": [
+      {
+       "id": "Katalog produk dan stok",
+       "en": "Product catalogue and stock"
+      },
+      {
+       "id": "Keranjang, diskon, dan struk",
+       "en": "Cart, discounts and receipts"
+      },
+      {
+       "id": "Laporan per kategori dan per hari",
+       "en": "Reports by category and by day"
+      },
+      {
+       "id": "Peran admin dan kasir",
+       "en": "Admin and cashier roles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "status",
+   "q": {
+    "id": "sekarang sampai mana?",
+    "en": "where is it now?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Proyek akademik dengan dua varian repositori. Ini bukan sistem yang dipakai toko sungguhan.",
+      "en": "An academic project with two repository variants. It is not used by a real store."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ],
+ "online-shop": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Antarmuka toko online bernama Lapakku, dengan halaman utama dan katalog produk.",
+      "en": "An online store interface called Lapakku, with a home page and a product catalogue."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin belajar menyusun halaman toko dengan Next.js.",
+      "en": "I wanted to learn how to put a store together with Next.js."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "shop-home",
+       "caption": {
+        "id": "Halaman utama",
+        "en": "Home page"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "shop-catalog",
+       "caption": {
+        "id": "Katalog produk",
+        "en": "Product catalogue"
+       }
+      }
+     ]
+    },
+    {
+     "text": {
+      "id": "Dijalankan lokal dengan produk contoh. Foto produknya diganti gambar polos.",
+      "en": "Run locally with sample products. The product photos are replaced with plain images."
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Halamannya memakai Next.js dan TypeScript, dengan skema data di Prisma.",
+      "en": "The pages use Next.js and TypeScript, with a data schema in Prisma."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "limits",
+   "q": {
+    "id": "batasannya apa?",
+    "en": "what are its limits?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Nama merek dan promo di dalamnya hanya contoh. Pembayaran dan checkout belum saya periksa, jadi tidak saya klaim.",
+      "en": "Brand names and offers in it are placeholders. I have not checked payment and checkout, so I do not claim them."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ],
+ "web-fajar": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Portofolio saya yang lama. Latarnya kanvas ASCII, menunya seperti konsol.",
+      "en": "My earlier portfolio. It has an ASCII canvas background and a menu that feels like a console."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin mencari identitas visual sendiri di web.",
+      "en": "I was looking for a visual identity of my own on the web."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "web-hero",
+       "caption": {
+        "id": "Halaman pembuka",
+        "en": "Opening page"
+       }
+      }
+     ]
+    },
+    {
+     "shots": [
+      {
+       "id": "web-menu",
+       "caption": {
+        "id": "Menu dan pilihan warna",
+        "en": "Menu and colour choices"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Tanpa framework. HTML, CSS, dan JavaScript biasa, dengan gambar yang disusun dari huruf di kanvas.",
+      "en": "No framework. Plain HTML, CSS and JavaScript, with a picture built from letters on a canvas."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "features",
+   "q": {
+    "id": "bisa apa saja?",
+    "en": "what can it do?"
+   },
+   "items": [
+    {
+     "list": [
+      {
+       "id": "Kanvas ASCII bergambar naga",
+       "en": "ASCII canvas with a dragon"
+      },
+      {
+       "id": "Menu melayang",
+       "en": "Floating menu"
+      },
+      {
+       "id": "Pilihan warna tema",
+       "en": "Theme colour choices"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "status",
+   "q": {
+    "id": "sekarang sampai mana?",
+    "en": "where is it now?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Sudah digantikan portofolio yang sedang kamu buka ini.",
+      "en": "It has been replaced by the portfolio you are looking at now."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ],
+ "web-anniversary": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Halaman cerita untuk sebuah perayaan, dengan warna marun dan emas.",
+      "en": "A storytelling page for a celebration, in maroon and gold."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Saya ingin mencoba bercerita lewat web, bukan hanya menampilkan informasi.",
+      "en": "I wanted to try telling a story on the web, not just showing information."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "aniv-hero",
+       "caption": {
+        "id": "Halaman pembuka",
+        "en": "Opening page"
+       }
+      },
+      {
+       "id": "aniv-gallery",
+       "caption": {
+        "id": "Galeri",
+        "en": "Gallery"
+       }
+      }
+     ]
+    },
+    {
+     "text": {
+      "id": "Nama, tanggal, dan foto di gambar ini contoh. Yang asli bersifat pribadi.",
+      "en": "The names, date and photos in these images are samples. The real ones are private."
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Satu halaman HTML dengan partikel dan hati yang digambar di kanvas.",
+      "en": "A single HTML page with particles and hearts drawn on a canvas."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "features",
+   "q": {
+    "id": "bisa apa saja?",
+    "en": "what can it do?"
+   },
+   "items": [
+    {
+     "list": [
+      {
+       "id": "Galeri dan alur cerita",
+       "en": "Gallery and story flow"
+      },
+      {
+       "id": "Penghitung waktu",
+       "en": "Time counter"
+      },
+      {
+       "id": "Animasi kanvas",
+       "en": "Canvas animation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ],
+ "mbg-python": [
+  {
+   "key": "intro",
+   "q": {
+    "id": "ini proyek apa?",
+    "en": "what is this project?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Skrip Python kecil yang menampilkan teks di terminal, huruf demi huruf.",
+      "en": "A small Python script that prints text in the terminal, one character at a time."
+     }
+    }
+   ]
+  },
+  {
+   "key": "goal",
+   "q": {
+    "id": "kenapa kamu buat ini?",
+    "en": "why did you make it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Untuk berlatih mengatur waktu dan keluaran terminal.",
+      "en": "To practise timing and terminal output."
+     }
+    }
+   ]
+  },
+  {
+   "key": "see",
+   "q": {
+    "id": "boleh lihat tampilannya?",
+    "en": "can I see it?"
+   },
+   "items": [
+    {
+     "shots": [
+      {
+       "id": "mbg-terminal",
+       "caption": {
+        "id": "Hasil di terminal",
+        "en": "Output in the terminal"
+       }
+      }
+     ]
+    },
+    {
+     "text": {
+      "id": "Teks di gambar ini contoh yang saya tulis sendiri.",
+      "en": "The text in this image is a sample I wrote."
+     }
+    }
+   ]
+  },
+  {
+   "key": "how",
+   "q": {
+    "id": "cara bikinnya gimana?",
+    "en": "how did you build it?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Setiap baris punya penanda waktu. Skripnya menghitung jeda, lalu menulis hurufnya satu per satu.",
+      "en": "Every line has a timestamp. The script works out the pause, then writes the letters one by one."
+     }
+    },
+    {
+     "stack": true
+    }
+   ]
+  },
+  {
+   "key": "status",
+   "q": {
+    "id": "sekarang sampai mana?",
+    "en": "where is it now?"
+   },
+   "items": [
+    {
+     "text": {
+      "id": "Hanya eksperimen, bukan aplikasi.",
+      "en": "Just an experiment, not an application."
+     }
+    }
+   ]
+  },
+  {
+   "key": "links",
+   "q": {
+    "id": "ada demo atau repositorinya?",
+    "en": "is there a demo or a repository?"
+   },
+   "items": [
+    {
+     "links": true
+    }
+   ]
+  }
+ ]
+}

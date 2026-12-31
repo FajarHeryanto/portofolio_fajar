@@ -1,0 +1,72 @@
+[
+ {
+  "id": "ambient-demo",
+  "title": "Ambient Demo",
+  "artist": "Original demo audio",
+  "album": "Portfolio demo",
+  "year": 2026,
+  "src": "demo/01-ambient-demo.mp3",
+  "cover": "demo/01-ambient-demo.webp",
+  "duration": 32.04
+ },
+ {
+  "id": "low-tide",
+  "title": "Low Tide",
+  "artist": "Original demo audio",
+  "album": "Portfolio demo",
+  "year": 2026,
+  "src": "demo/02-low-tide.mp3",
+  "cover": "demo/02-low-tide.webp",
+  "duration": 40.068
+ },
+ {
+  "id": "blue-lantern",
+  "title": "Blue Lantern",
+  "artist": "Original demo audio",
+  "album": "Portfolio demo",
+  "year": 2026,
+  "src": "demo/03-blue-lantern.mp3",
+  "cover": "demo/03-blue-lantern.webp",
+  "duration": 32.04
+ },
+ {
+  "id": "soft-compile",
+  "title": "Soft Compile",
+  "artist": "Original demo audio",
+  "album": "Portfolio demo",
+  "year": 2026,
+  "src": "demo/04-soft-compile.mp3",
+  "cover": "demo/04-soft-compile.webp",
+  "duration": 28.044
+ },
+ {
+  "id": "night-index",
+  "title": "Night Index",
+  "artist": "Original demo audio",
+  "album": "Portfolio demo",
+  "year": 2026,
+  "src": "demo/05-night-index.mp3",
+  "cover": "demo/05-night-index.webp",
+  "duration": 36.036
+ },
+ {
+  "id": "paper-boat",
+  "title": "Paper Boat",
+  "artist": "Original demo audio",
+  "album": "Portfolio demo",
+  "year": 2026,
+  "src": "demo/06-paper-boat.mp3",
+  "cover": "demo/06-paper-boat.webp",
+  "duration": 28.044
+ },
+ {
+  "id": "slow-query",
+  "title": "Slow Query",
+  "artist": "Original demo audio",
+  "album": "Portfolio demo",
+  "year": 2026,
+  "src": "demo/07-slow-query.mp3",
+  "cover": "demo/07-slow-query.webp",
+  "duration": 40.068
+ }
+]

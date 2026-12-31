@@ -1,0 +1,22 @@
+/* Ukuran bertanda [ukur] diambil dari tangkapan web referensi 1440×900. Rinciannya di docs/REFERENCE_AUDIT.md */
+:root {
+  color-scheme: light;
+  --ink: #1d1d1f; --ink2: #6e6e73; --ink3: #86868b; --accent: #0071e3; --link: #0071e3;
+  --hero1: #fdfdfe; --hero2: #f0f1f5; --win: #fff; --side: #f1f2f6; --line: #0000001a; --field: #fff; --chip: #ececef; --hover: #0000000d;
+  --wg1: #fffffffa; --wg2: #fafbfdf5; --glass: #ffffff59; --glass-edge: #ffffff80; --capsule: #ffffffb8; --cap-on: #0000001a; --solid: #fff;
+  --menu: #f4f5f8e0; --green: #1a7f37; --green-bg: #d9f7df; --demo: #8a5a00; --demo-bg: #fff0cf;
+  --r-win: 26px; --r-wg: 28px; --r-side: 20px; /* [ukur] */
+  --nav-y: 42px; --top: 110px; --mb: 33px;
+  --sans: Inter, -apple-system, system-ui, "Segoe UI", sans-serif;
+  --sys: -apple-system, "SF Pro Text", Inter, system-ui, "Segoe UI", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, "Cascadia Code", Consolas, "DejaVu Sans Mono", monospace;
+  --spring: linear(0, .009, .035 2.1%, .141 4.4%, .723 12.9%, .938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, .991, .977 51%, .974 53.800%, .975 57.100%, .997 69.800%, 1.003 76.900%, 1);
+  --out: cubic-bezier(.2, .8, .2, 1);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #f5f5f7; --ink2: #a1a1a6; --ink3: #7c7c82; --link: #4aa3ff;
+  --hero1: #0a0a0b; --hero2: #17171a; --win: #1d1d20; --side: #2a2a2e; --line: #ffffff1f; --field: #2c2c30; --chip: #323237; --hover: #ffffff12;
+  --wg1: #1c1c20f5; --wg2: #1c1c20f0; --glass: #1c1c2459; --glass-edge: #ffffff26; --capsule: #20202a99; --cap-on: #ffffff24; --solid: #000;
+  --menu: #26262be6; --green: #5fd37c; --green-bg: #17401f; --demo: #ffd37a; --demo-bg: #4a3710;
+}

@@ -1,0 +1,28 @@
+import { expect, test, type Page } from '@playwright/test';
+import { existsSync } from 'node:fs';
+/** Sampul di permukaan CD. Bagian yang memutar lagu hanya jalan dengan LOCAL=1, karena situs publik tidak membawa berkas lagu. */
+const LOCAL = !!process.env.LOCAL && existsSync('private/playlist.json'), errors: string[] = [];
+test.use({ locale: 'en-US' });
+test.beforeEach(async ({ page }) => { errors.length = 0; page.on('pageerror', (e) => errors.push(String(e))); page.on('response', (r) => r.status() >= 400 && errors.push(`${r.status()} ${r.url()}`)); await page.addInitScript(() => { try { sessionStorage.setItem('fp.intro', 'seen'); } catch { /* about:blank */ } }); await page.goto('/#work'); await expect(page.locator('.w-work')).toBeVisible(); await page.waitForTimeout(900); await page.click('[data-app=music]'); await page.waitForTimeout(200); await expect(page.locator('.gmesh')).toHaveCount(0, { timeout: 9000 }); await page.waitForTimeout(250); });
+test.afterEach(() => expect(errors).toEqual([]));
+const next = (p: Page) => p.locator('.mbar').getByRole('button', { name: 'Next song' }).click();
+const cds = (p: Page) => p.locator('.cd').evaluateAll((e) => e.map((c) => { const f = c.querySelector('.dface')!, i = f.querySelector('img')!, m = new DOMMatrix(getComputedStyle(f).transform); return { cur: (c as HTMLElement).dataset.cur === 'true', src: new URL(i.src).pathname, ok: i.complete && i.naturalWidth >= 512 && i.naturalWidth === i.naturalHeight, deg: ((Math.atan2(m.b, m.a) * 180) / Math.PI + 360) % 360, seen: getComputedStyle(c).visibility !== 'hidden' }; }));
+/** Warna di tiga titik piringan dan di lubangnya, langsung dari berkas gambarnya. */
+const look = (p: Page, src: string) => p.evaluate(async (u) => { const i = new Image(); i.src = u; await i.decode(); const c = document.createElement('canvas'); c.width = c.height = 100; const x = c.getContext('2d')!; x.drawImage(i, 0, 0, 100, 100); const px = (a: number, b: number) => [...x.getImageData(a, b, 1, 1).data]; return { hole: px(50, 50)[3], corner: px(1, 1)[3], face: px(50, 14)[3], id: [px(30, 30), px(70, 72), px(50, 12), px(20, 60)].flat().join() }; }, src);
+
+test('Music: tujuh CD memakai tujuh gambar berbeda dan isi yang sedang dipakai tertulis', async ({ page }) => {
+  const all = await cds(page); expect(all).toHaveLength(7); expect(new Set(all.map((c) => c.src)).size).toBe(7); expect(all.every((c) => c.ok)).toBe(true); for (const c of all) expect(c.src).toMatch(LOCAL ? /\/private\/music\/discs\/0\d-/ : /\/assets\/cd\/[a-z-]+\.webp$/);
+  const seen = []; for (const c of all) { const l = await look(page, c.src); expect(l).toMatchObject({ hole: 0, corner: 0, face: 255 }); seen.push(l.id); } expect(new Set(seen).size).toBe(7);
+  await expect(page.locator('.mtags [data-mode]')).toHaveText(LOCAL ? 'Local full-content' : 'Listen on Apple Music'); expect(await page.locator('meta[name=fajar-content]').getAttribute('content')).toBe(LOCAL ? 'LOCAL FULL-CONTENT' : 'PUBLIC-SAFE');
+});
+test('Music: CD aktif mengikuti lagu, CD baru mulai tegak, CD di samping tegak dan diam', async ({ page }) => { test.skip(!LOCAL, 'butuh berkas lagu');
+  await page.click('.mplay'); await expect(page.locator('.wg.np h3 em')).toHaveText('Playing', { timeout: 9000 }); await page.waitForTimeout(1500); let c = await cds(page), was = c.find((x) => x.cur)!; expect(was.deg).toBeGreaterThan(5); for (const x of c.filter((q) => !q.cur)) expect(x.deg).toBeLessThan(.1);
+  for (let i = 0; i < 7; i++) { await next(page); await page.waitForTimeout(60); const now = (await cds(page)).find((x) => x.cur)!; expect(now.src).not.toBe(was.src); expect(Math.min(now.deg, 360 - now.deg)).toBeLessThan(25); await page.waitForTimeout(900); c = await cds(page); for (const x of c.filter((q) => !q.cur)) expect(Math.min(x.deg, 360 - x.deg)).toBeLessThan(.1); was = c.find((x) => x.cur)!;
+    const title = await page.locator('.minfo h3').textContent(); await expect(page.locator('.wg.np > strong')).toHaveText(title!); for (const s of ['.wg.np .dface img', '.now .dface img']) expect(new URL(await page.locator(s).evaluate((e: HTMLImageElement) => e.src)).pathname, s).toBe(was.src); }
+  expect(c.filter((x) => x.seen).length).toBeGreaterThanOrEqual(5);
+});
+test('Music: status di jendela dan widget mengikuti pemutar', async ({ page }) => { test.skip(!LOCAL, 'butuh berkas lagu'); const tag = page.locator('.mtags [data-on]'), wg = page.locator('.wg.np h3 em'); await expect(tag).toHaveText('Paused'); await expect(wg).toHaveText('Paused'); await page.click('.mplay'); await expect(tag).toHaveText('Playing', { timeout: 9000 }); await expect(wg).toHaveText('Playing'); await page.locator('.wg.np .round').click(); await expect(tag).toHaveText('Paused'); await expect(wg).toHaveText('Paused'); });
+test('Music: lagu dibiarkan sampai habis, lalu lagu, CD, dan widget pindah bersama', async ({ page }) => { test.skip(!LOCAL, 'butuh berkas lagu');
+  test.setTimeout(90000); await page.click('.mplay'); const a = await page.locator('.minfo h3').textContent(); await expect(page.locator('.mtags [data-on]')).toHaveText('Playing', { timeout: 9000 }); const dur = +(await page.locator('#mus-seek').getAttribute('max'))!; await page.locator('#mus-seek').fill(String((dur - 4).toFixed(1)));
+  await expect(page.locator('.minfo h3')).not.toHaveText(a!, { timeout: 15000 }); const b = await page.locator('.minfo h3').textContent(); await expect(page.locator('.wg.np > strong')).toHaveText(b!); await expect(page.locator('.mtags [data-on]')).toHaveText('Playing', { timeout: 9000 }); expect(new URL(await page.locator('.wg.np .dface img').evaluate((e: HTMLImageElement) => e.src)).pathname).toBe((await cds(page)).find((x) => x.cur)!.src);
+});

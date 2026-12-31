@@ -1,0 +1,105 @@
+{
+ "note": "[weather] [folder] [toggle] [sql] adalah kontrol di dalam kalimat; *kata* tampil berantakan lalu rapi.",
+ "lines": {
+  "en": [
+   "Rain or [weather] shine, I turn",
+   "[folder] *tangled* ideas into apps,",
+   "keep them [toggle] secure, and",
+   "make data [sql] easy to ask."
+  ],
+  "id": [
+   "Hujan atau [weather] cerah, saya",
+   "ubah [folder] ide *kusut* jadi aplikasi,",
+   "jaga tetap [toggle] aman, lalu",
+   "buat data [sql] mudah dicari."
+  ]
+ },
+ "weather": {
+  "status": "demo",
+  "place": {
+   "id": "Depok",
+   "en": "Depok"
+  },
+  "rain": {
+   "t": 24,
+   "label": {
+    "id": "Hujan",
+    "en": "Rain"
+   }
+  },
+  "sun": {
+   "t": 30,
+   "label": {
+    "id": "Cerah",
+    "en": "Sunny"
+   }
+  },
+  "high": 30,
+  "low": 23,
+  "hours": [
+   [
+    "10",
+    "rain",
+    24
+   ],
+   [
+    "11",
+    "rain",
+    25
+   ],
+   [
+    "12",
+    "part",
+    27
+   ],
+   [
+    "13",
+    "sun",
+    29
+   ],
+   [
+    "14",
+    "sun",
+    30
+   ]
+  ]
+ },
+ "toggle": {
+  "id": "Mode aman",
+  "en": "Secure mode"
+ },
+ "skills": [
+  {
+   "id": "dev",
+   "label": {
+    "id": "Pengembangan",
+    "en": "Development"
+   },
+   "sub": "HTML, CSS, Java"
+  },
+  {
+   "id": "sec",
+   "label": {
+    "id": "Keamanan siber",
+    "en": "Cybersecurity"
+   },
+   "sub": ""
+  },
+  {
+   "id": "sql",
+   "label": {
+    "id": "Database SQL",
+    "en": "SQL Database"
+   },
+   "sub": "MySQL"
+  },
+  {
+   "id": "web",
+   "label": {
+    "id": "Desain",
+    "en": "Design"
+   },
+   "sub": "Figma, Photoshop"
+  }
+ ]
+}

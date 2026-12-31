@@ -1,0 +1,322 @@
+[
+ {
+  "id": "nexora-erp",
+  "title": "Nexora ERP",
+  "category": "Web",
+  "label": "Web / Enterprise",
+  "tag": {
+   "id": "Prototipe",
+   "en": "Prototype"
+  },
+  "status": {
+   "id": "Prototipe interaktif, Fase 1",
+   "en": "Interactive prototype, Phase 1"
+  },
+  "featured": true,
+  "stack": [
+   "React",
+   "TypeScript",
+   "Vite",
+   "Tailwind CSS",
+   "Recharts",
+   "Radix UI"
+  ],
+  "description": {
+   "id": "Prototipe ERP: ringkasan bisnis, persediaan, pembelian, dan penjualan.",
+   "en": "An ERP prototype for business overview, inventory, purchasing and sales."
+  },
+  "links": []
+ },
+ {
+  "id": "cinevault",
+  "title": "CineVault",
+  "category": "Mobile",
+  "label": "Mobile / Database",
+  "tag": {
+   "id": "Uji internal",
+   "en": "Internal testing"
+  },
+  "status": {
+   "id": "Persiapan uji internal Android",
+   "en": "Preparing for Android internal testing"
+  },
+  "featured": true,
+  "stack": [
+   "Flutter",
+   "Dart",
+   "Riverpod",
+   "GoRouter",
+   "Firebase Authentication",
+   "Cloud Firestore",
+   "qr_flutter"
+  ],
+  "description": {
+   "id": "Aplikasi pemesanan tiket bioskop dengan pilihan kursi dan tiket QR.",
+   "en": "A cinema booking app with seat selection and QR tickets."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": null,
+    "note": {
+     "id": "Belum publik",
+     "en": "Not public yet"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tetes-attendance",
+  "title": "Tetes",
+  "category": "Mobile",
+  "label": "Mobile / HR",
+  "tag": {
+   "id": "Prototipe",
+   "en": "Prototype"
+  },
+  "status": {
+   "id": "Prototipe iPhone, data disimpan lokal",
+   "en": "iPhone prototype, data stored locally"
+  },
+  "featured": true,
+  "stack": [
+   "Flutter",
+   "Dart",
+   "Geolocator",
+   "Image Picker",
+   "SharedPreferences",
+   "Path Provider",
+   "Fragment Shader"
+  ],
+  "description": {
+   "id": "Absensi karyawan di iPhone dengan lokasi, selfie, dan tinjauan HRD.",
+   "en": "Employee attendance on iPhone with location, selfies and HR review."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": "https://github.com/FajarHeryanto/Aplikasi-Tetes-Absensi-Kerja"
+   }
+  ]
+ },
+ {
+  "id": "vps-monitoring",
+  "title": "VPS Monitoring Stack",
+  "category": "Dev",
+  "label": "DevOps / Infrastructure",
+  "tag": {
+   "id": "Dokumentasi",
+   "en": "Documentation"
+  },
+  "status": {
+   "id": "Dokumentasi dan bukti visual",
+   "en": "Documentation and visual evidence"
+  },
+  "featured": true,
+  "stack": [
+   "Linux",
+   "Docker",
+   "Docker Compose",
+   "Portainer CE",
+   "Prometheus",
+   "Node Exporter",
+   "Grafana",
+   "Uptime Kuma",
+   "Telegram Bot API"
+  ],
+  "description": {
+   "id": "Pemantauan server: dasbor metrik, cek uptime, dan notifikasi Telegram.",
+   "en": "Server monitoring with metric dashboards, uptime checks and Telegram alerts."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": "https://github.com/FajarHeryanto/vps-monitoring-stack"
+   }
+  ]
+ },
+ {
+  "id": "pos-system",
+  "title": "POS System",
+  "category": "Web",
+  "label": "Web / Database",
+  "tag": {
+   "id": "Akademik",
+   "en": "Academic"
+  },
+  "status": {
+   "id": "Proyek akademik, dua varian",
+   "en": "Academic project, two variants"
+  },
+  "featured": true,
+  "stack": [
+   "Go",
+   "Gin",
+   "C",
+   "COBOL",
+   "SQLite",
+   "PostgreSQL",
+   "Supabase",
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Bootstrap"
+  ],
+  "description": {
+   "id": "Sistem kasir berbasis web yang menggabungkan Go, C, dan COBOL.",
+   "en": "A web point of sale that combines Go, C and COBOL."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": "https://github.com/FajarHeryanto/pos-system-go-c-cobol",
+    "label": {
+     "id": "Varian lokal, SQLite",
+     "en": "Local variant, SQLite"
+    }
+   },
+   {
+    "type": "repository",
+    "url": "https://github.com/FajarHeryanto/Web_pos-system",
+    "label": {
+     "id": "Varian web, PostgreSQL",
+     "en": "Web variant, PostgreSQL"
+    }
+   },
+   {
+    "type": "demo",
+    "url": "https://webpos-system.vercel.app/"
+   }
+  ]
+ },
+ {
+  "id": "online-shop",
+  "title": "Web Online Shop",
+  "category": "Web",
+  "label": "Web / E-commerce",
+  "tag": {
+   "id": "Eksplorasi",
+   "en": "Exploration"
+  },
+  "status": {
+   "id": "Eksplorasi antarmuka toko",
+   "en": "Store interface exploration"
+  },
+  "featured": true,
+  "stack": [
+   "Next.js",
+   "React",
+   "TypeScript",
+   "Tailwind CSS",
+   "Prisma"
+  ],
+  "description": {
+   "id": "Antarmuka toko online yang dibuat dengan Next.js dan TypeScript.",
+   "en": "An online store interface built with Next.js and TypeScript."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": "https://github.com/FajarHeryanto/Web_Online-Shop"
+   },
+   {
+    "type": "demo",
+    "url": "https://web-online-shop-chi.vercel.app/"
+   }
+  ]
+ },
+ {
+  "id": "web-fajar",
+  "title": "Web Fajar",
+  "category": "Web",
+  "label": "Web / Creative",
+  "tag": {
+   "id": "Konsep lama",
+   "en": "Earlier concept"
+  },
+  "status": {
+   "id": "Konsep portofolio terdahulu",
+   "en": "Earlier portfolio concept"
+  },
+  "featured": false,
+  "stack": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Canvas"
+  ],
+  "description": {
+   "id": "Portofolio lama dengan kanvas ASCII dan menu bergaya konsol.",
+   "en": "An earlier portfolio with an ASCII canvas and a console-style menu."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": "https://github.com/FajarHeryanto/Web_Fajar"
+   }
+  ]
+ },
+ {
+  "id": "web-anniversary",
+  "title": "Web Anniversary",
+  "category": "Web",
+  "label": "Web / Creative",
+  "tag": {
+   "id": "Personal",
+   "en": "Personal"
+  },
+  "status": {
+   "id": "Proyek personal",
+   "en": "Personal project"
+  },
+  "featured": false,
+  "stack": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Canvas"
+  ],
+  "description": {
+   "id": "Halaman cerita dengan galeri dan animasi kanvas.",
+   "en": "A storytelling page with a gallery and canvas animation."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": null,
+    "note": {
+     "id": "Tidak ditautkan karena berisi foto pribadi",
+     "en": "Not linked, it contains personal photos"
+    }
+   }
+  ]
+ },
+ {
+  "id": "mbg-python",
+  "title": "MBG Python",
+  "category": "Dev",
+  "label": "Dev / Experiment",
+  "tag": {
+   "id": "Eksperimen",
+   "en": "Experiment"
+  },
+  "status": {
+   "id": "Eksperimen Python kecil",
+   "en": "Small Python experiment"
+  },
+  "featured": false,
+  "stack": [
+   "Python"
+  ],
+  "description": {
+   "id": "Skrip terminal yang menampilkan teks huruf demi huruf.",
+   "en": "A terminal script that prints text one character at a time."
+  },
+  "links": [
+   {
+    "type": "repository",
+    "url": "https://github.com/FajarHeryanto/MBG-Mas-Bahlil-Ganteng"
+   }
+  ]
+ }
+]
