@@ -44,5 +44,5 @@ export function CityMap({ wide = false }: { wide?: boolean }) {
 /** CD: sampul berputar, kilau cahaya tetap di tempat seperti pantulan lampu sungguhan. */
 export function Disc({ t, spin, small, idle }: { t: Track; spin: boolean; small?: boolean; idle?: boolean }) {
   const r = useRef<HTMLSpanElement>(null), src = face(t); useLayoutEffect(() => (idle ? rest : turn)(r.current!), [idle]);
-  return <span className="disc" data-spin={spin} data-track={t.id} aria-hidden="true"><span className="dface" data-raw={__FULL__.music && !t.disc || undefined} ref={r}><img src={src} alt="" width="512" height="512" draggable={false} decoding="async" fetchPriority={small ? 'low' : undefined} /></span><img className="dgloss" src={asset(small ? 'disc-gloss-256.webp' : 'disc-gloss.webp')} alt="" width="256" height="256" draggable={false} decoding="async" fetchPriority="low" /></span>;
+  return <span className="disc" data-spin={spin} data-track={t.id} aria-hidden="true"><span className="dface" data-raw={__FULL__.covers && !t.disc || undefined} ref={r}><img src={src} alt="" width="512" height="512" draggable={false} decoding="async" fetchPriority={small ? 'low' : undefined} /></span><img className="dgloss" src={asset(small ? 'disc-gloss-256.webp' : 'disc-gloss.webp')} alt="" width="256" height="256" draggable={false} decoding="async" fetchPriority="low" /></span>;
 }

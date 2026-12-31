@@ -1,35 +1,40 @@
 {
- "note": "Izin publikasi per berkas. Ubah approved menjadi true hanya bila izinnya benar-benar ada, dan isi evidence dengan bukti (nama pemberi izin, tanggal, nomor lisensi). Berkasnya lalu disalin ke assets-licensed/ dengan jalur yang sama. Lihat README, bagian Izin aset.",
+ "note": "Izin publikasi per berkas. Ubah approved menjadi true hanya bila izinnya benar-benar ada, dan isi evidence dengan bukti (nama pemberi izin, tanggal, nomor lisensi). owner_decision bukan izin: berkasnya tetap tanpa lisensi, tetapi pemilik situs memutuskan menerbitkannya dan menanggung risikonya; hanya berlaku untuk ikon dan sampul, tidak untuk lagu. Berkas yang terbit disalin ke assets-licensed/ dengan jalur yang sama. Lihat README, bagian Izin aset.",
  "icons": [
   {
    "file": "dock/messages.webp",
    "sha256": "0e9ad8953b0fdcc3a3d3edcb4e8574cfa7e50b13c85d265b5f6fbfa746a764a9",
    "approved": false,
-   "evidence": null
+   "evidence": null,
+   "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
   },
   {
    "file": "dock/notes.webp",
    "sha256": "88f3302486e590c4306330e97e38de09be1f6c6996135a6c6d0fc4281d7a5704",
    "approved": false,
-   "evidence": null
+   "evidence": null,
+   "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
   },
   {
    "file": "dock/music.webp",
    "sha256": "371a2db38d9bdf821fc7c3aac6a0694e02829255d7e59ac6f15304af8ad74024",
    "approved": false,
-   "evidence": null
+   "evidence": null,
+   "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
   },
   {
    "file": "dock/terminal.webp",
    "sha256": "26488448335fe24be6730daccac1d5b0ede4783e580fb38977d6b62171a0196e",
    "approved": false,
-   "evidence": null
+   "evidence": null,
+   "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
   },
   {
    "file": "dock/photos.webp",
    "sha256": "af3ae3e0bef3a04413f935fcaf640e30a186008ff54bc4b2841e97f1ffb8adbf",
    "approved": false,
-   "evidence": null
+   "evidence": null,
+   "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
   }
  ],
  "music": [
@@ -46,7 +51,8 @@
     "file": "music/covers/01-die-with-a-smile.webp",
     "sha256": "c6e262f8e08aa8455960da0a531591e8ddbf75eab91fb3188554245095654600",
     "approved": false,
-    "evidence": null
+    "evidence": null,
+    "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
    }
   },
   {
@@ -62,7 +68,8 @@
     "file": "music/covers/02-dear-god.webp",
     "sha256": "3608f39820a3fa398f71fdaafd84211ecbf3a9b14bfb54a56d0a9952269cd474",
     "approved": false,
-    "evidence": null
+    "evidence": null,
+    "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
    }
   },
   {
@@ -78,7 +85,8 @@
     "file": "music/covers/03-end-of-beginning.webp",
     "sha256": "daab91cfca811dce65525f7d119de76cef285fa073a6081e5605e07a2c4249d4",
     "approved": false,
-    "evidence": null
+    "evidence": null,
+    "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
    }
   },
   {
@@ -94,7 +102,8 @@
     "file": "music/covers/04-birds-of-a-feather.webp",
     "sha256": "d8d4894d1c802aa944a215420a3dfd2742221c3e447298bfb5e5d857a9486439",
     "approved": false,
-    "evidence": null
+    "evidence": null,
+    "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
    }
   },
   {
@@ -110,7 +119,8 @@
     "file": "music/covers/05-so-far-away.webp",
     "sha256": "71c829e64272a2de6caf2d6239c1604eb0e5515d8736cfd447e25d0479355a8c",
     "approved": false,
-    "evidence": null
+    "evidence": null,
+    "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
    }
   },
   {
@@ -126,7 +136,8 @@
     "file": "music/covers/06-heat-waves.webp",
     "sha256": "255fe77d79ca650667d11cd6e735b7a9df5de574fca6932efb05170751fe8136",
     "approved": false,
-    "evidence": null
+    "evidence": null,
+    "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
    }
   },
   {
@@ -142,7 +153,8 @@
     "file": "music/covers/07-the-reason.webp",
     "sha256": "18779d547ba17cc436becb3bb18aeb19db0f62cdbb44199b30ff138b5ee50dd8",
     "approved": false,
-    "evidence": null
+    "evidence": null,
+    "owner_decision": "Tanpa lisensi tertulis. Diterbitkan atas keputusan dan risiko pemilik situs, 31 Desember 2026."
    }
   }
  ]

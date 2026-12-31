@@ -52,12 +52,12 @@ npm run build:local && npm run preview:local    # hasil build, isi lengkap (dist
 
 ## Izin aset
 
-Selama izinnya belum tercatat, `npm run build:release` memakai ikon dan sampul pengganti serta cuplikan resmi Apple 30 detik, dan mengatakannya di terminal. Tautan Apple Music dan keterangan sumbernya harus tetap tampil di mode itu.
+Lima ikon Dock dan tujuh sampul album terbit tanpa lisensi tertulis, atas keputusan pemilik situs (`owner_decision` di `assets-licensed.json`). Tujuh MP3 tidak ikut: situs publik memutar cuplikan resmi Apple 30 detik. Tautan Apple Music dan keterangan sumbernya harus tetap tampil di mode itu.
 
-Setelah izinnya benar-benar ada:
+Untuk menarik ikon atau sampul, hapus `owner_decision` dan berkasnya di `assets-licensed/`; rilis kembali memakai pengganti. Untuk menerbitkan lagu penuh, izinnya harus benar-benar ada, lalu:
 
-1. Di `assets-licensed.json`, ubah `approved` menjadi `true` dan isi `evidence` (pemberi izin, tanggal, nomor lisensi) untuk setiap berkas dalam kelompoknya: 5 ikon, atau 7 lagu beserta 7 sampul.
+1. Di `assets-licensed.json`, ubah `approved` menjadi `true` dan isi `evidence` (pemberi izin, tanggal, nomor lisensi) untuk ketujuh lagu beserta sampulnya. Lagu tidak menerima `owner_decision`.
 2. Salin berkasnya dari `private/` ke `assets-licensed/` dengan jalur yang sama, misalnya `assets-licensed/music/audio/02-dear-god.mp3`.
 3. Jalankan `npm run rights`, lalu `npm run build:release`.
 
-Rilis lalu memakai ikon, sampul, dan lagu penuh itu tanpa mengubah kode. Berkas yang belum disetujui atau isinya berbeda ditolak oleh build, audit, dan CI. Rinciannya di `docs/ASSET_REGISTER.md`.
+Rilis lalu memakai lagu penuh itu tanpa mengubah kode. Berkas yang belum disetujui atau isinya berbeda ditolak oleh build, audit, dan CI. Rinciannya di `docs/ASSET_REGISTER.md`.
