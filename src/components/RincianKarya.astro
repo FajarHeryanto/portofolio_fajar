@@ -1,0 +1,35 @@
+---
+// Isi rincian yang sama dipakai di jendela detail dan di halaman karya.
+import { getImage, Image } from 'astro:assets';
+import { render, type CollectionEntry } from 'astro:content';
+
+interface Props { karya: CollectionEntry<'karya'>; tingkat?: 'h1' | 'h2'; idJudul?: string; }
+const { karya, tingkat: Judul = 'h1', idJudul } = Astro.props;
+const { data } = karya;
+const { Content } = await render(karya);
+const besar = await Promise.all(data.gambar.map((g) => getImage({ src: g.berkas, width: 1600, format: 'webp' })));
+---
+<div class="galeri" data-galeri>
+  <Image class="utama-galeri" src={data.gambar[0].berkas} alt={data.gambar[0].alt} width={1600} format="webp" loading="eager" />
+  <div class="pilihan">
+    {data.gambar.map((g, i) => (
+      <a href={besar[i].src} data-alt={g.alt} aria-label={`Gambar ${i + 1} dari ${data.gambar.length}: ${g.alt}`} aria-current={i === 0 ? 'true' : undefined}>
+        <Image src={g.berkas} alt="" width={400} format="webp" loading="eager" />
+      </a>
+    ))}
+  </div>
+</div>
+<div class="rinci">
+  <div>
+    <Judul id={idJudul}>{data.judul}</Judul>
+    <p class="besar">{data.ringkas}</p>
+    <div class="isi"><Content /></div>
+    {data.tautan && <a class="tombol" href={data.tautan} target="_blank" rel="noopener">Buka situs</a>}
+  </div>
+  <dl>
+    <dt>Peran</dt><dd>{data.peran}</dd>
+    <dt>Bidang</dt><dd>{data.bidang}</dd>
+    <dt>Tahun</dt><dd>{data.tahun}</dd>
+    {data.contoh && <><dt>Status</dt><dd>Karya contoh, bukan proyek klien</dd></>}
+  </dl>
+</div>

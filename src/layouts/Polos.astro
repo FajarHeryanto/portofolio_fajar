@@ -1,0 +1,18 @@
+---
+// Kerangka halaman tanpa 3D: karya, daftar karya, dan 404.
+import Dasar from './Dasar.astro';
+import Sosial from '../components/Sosial.astro';
+import { SITUS } from '../data/situs';
+
+interface Props { judul: string; deskripsi?: string; }
+---
+<Dasar {...Astro.props}>
+  <svg class="orbit-latar" viewBox="0 0 1000 1000" aria-hidden="true">{[170, 250, 330, 410, 490].map((r) => <circle cx="500" cy="500" r={r}></circle>)}</svg>
+  <header>
+    <a href="/" class="nama">{SITUS.namaPendek}</a>
+    <a href="/karya/" class="tombol">Semua karya</a>
+    <a href={`mailto:${SITUS.email}`} class="tombol utama">Hubungi saya</a>
+  </header>
+  <main class="halaman"><slot /></main>
+  <footer class="kaki"><div><a href="/">Beranda</a><a href={`mailto:${SITUS.email}`}>{SITUS.email}</a></div><Sosial /></footer>
+</Dasar>

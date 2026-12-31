@@ -1,0 +1,110 @@
+---
+import { getImage, Image } from 'astro:assets';
+import Dasar from '../layouts/Dasar.astro';
+import RincianKarya from '../components/RincianKarya.astro';
+import KisiKarya from '../components/KisiKarya.astro';
+import Sosial from '../components/Sosial.astro';
+import { SITUS, KEAHLIAN, CATATAN_KEAHLIAN, alamat } from '../data/situs';
+import { JUMLAH_DI_ADEGAN, keterangan, semuaKarya } from '../data/karya';
+
+const daftar = await semuaKarya();
+const adegan = daftar.slice(0, JUMLAH_DI_ADEGAN);
+const ukuran = (gambar: ImageMetadata, width: number) => getImage({ src: gambar, width, format: 'webp', quality: 82 }).then((g) => g.src);
+
+// Tekstur untuk adegan 3D: gambar panel dan versi panel kaca, dalam ukuran desktop dan ponsel.
+const data = {
+  karya: await Promise.all(
+    adegan.map(async ({ id, data: k }) => {
+      const gambar = k.gambar.map((g) => g.berkas), kaca = k.panel ?? gambar;
+      return {
+        id, judul: k.judul, keterangan: keterangan(k, k.bidang), alamat: alamat(`/karya/${id}/`),
+        besar: { panel: await Promise.all(gambar.map((g) => ukuran(g, 768))), kaca: await Promise.all(kaca.map((g) => ukuran(g, 1024))) },
+        kecil: { panel: await Promise.all(gambar.map((g) => ukuran(g, 512))), kaca: await Promise.all(kaca.map((g) => ukuran(g, 640))) },
+      };
+    }),
+  ),
+  profesi: SITUS.profesiBergantian,
+};
+const judulKarya = (id: string) => daftar.find((k) => k.id === id)?.data.judul;
+const [awalEmail, akhirEmail] = SITUS.email.split('@');
+const bagian = [['pembuka', 'Pembuka'], ['masuk', 'Masuk orbit'], ['karya', 'Karya pilihan'], ['tentang', 'Tentang'], ['keahlian', 'Keahlian'], ['kontak', 'Kontak']];
+---
+<Dasar>
+  <script is:inline src={alamat('/awal.js')} slot="kepala"></script>
+  <canvas id="dunia" aria-hidden="true"></canvas>
+  <div id="label-ahli" aria-hidden="true">{KEAHLIAN.flatMap((k, o) => k.isi.map((x) => <span data-o={o}>{x}</span>))}</div>
+
+  <header>
+    <a href="#pembuka" class="nama">{SITUS.namaPendek}</a>
+    <a href="#kontak" class="tombol utama">Hubungi saya</a>
+    <details id="menu">
+      <summary class="tombol">Menu</summary>
+      <nav aria-label="Menu">
+        <a href="#karya">Karya pilihan</a><a href="#tentang">Tentang</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a><a href={alamat('/karya/')} data-semua>Semua karya</a>
+      </nav>
+    </details>
+  </header>
+  <nav id="orbit" aria-label="Bagian halaman">
+    <svg viewBox="0 0 40 300" aria-hidden="true"><path d="M34 6Q-10 150 34 294"></path><path id="jejak" pathLength="1" d="M34 6Q-10 150 34 294"></path></svg>
+    {bagian.map(([id, nama]) => <a href={`#${id}`}><span>{nama}</span></a>)}
+  </nav>
+
+  <main>
+    <section id="pembuka" style="--p:100"><div>
+      <div class="tengah"><h1>{SITUS.nama}</h1><p id="peran">{SITUS.profesi}</p></div>
+      <p class="pengantar">{SITUS.pengantar}</p>
+      <p id="status" role="status"></p>
+      <a href="#masuk" class="petunjuk"><span>Scroll untuk masuk</span></a>
+      <a href={alamat('/karya/')} class="tombol sudut" data-semua>Semua karya</a>
+    </div></section>
+
+    <section id="masuk" style="--p:150"><div><div class="bawah"><h2>Enam karya, tiga bidang</h2><p>Frontend & 3D, database, dan keamanan web</p></div></div></section>
+
+    <section id="karya" style="--p:600" aria-label="Karya pilihan"><div><div id="daftar-karya">
+      {adegan.map(({ id, data: k }) => (
+        <article>
+          <Image class="hanya-tanpa3d" src={k.gambar[0].berkas} alt={k.gambar[0].alt} width={900} format="webp" loading="lazy" />
+          <p class="kecil">{keterangan(k, k.tahun)}</p><h2>{k.judul}</h2><p>{k.ringkas}</p><p class="kecil">{k.bidang}</p>
+          <a class="tombol" href={alamat(`/karya/${id}/`)} data-buka={id} aria-label={`Lihat detail ${k.judul}`}>Lihat detail</a>
+        </article>
+      ))}
+    </div></div></section>
+
+    <section id="tentang" style="--p:150"><div><div class="kiri">
+      <h2>{SITUS.tentang.judul}</h2><p>{SITUS.tentang.isi}</p>
+      {SITUS.tentang.catatan && <p class="kecil">{SITUS.tentang.catatan}</p>}
+    </div></div></section>
+
+    <section id="keahlian" style="--p:420"><div><div class="kiri"><h2>Keahlian</h2>
+      <div id="daftar-keahlian">
+        {KEAHLIAN.map((k) => (
+          <article><h3>{k.nama}</h3><div><div>
+            <ul>{k.isi.map((x) => <li>{x}</li>)}</ul>
+            <p class="kecil">Dipakai di {k.karya.map(judulKarya).filter(Boolean).join(' dan ')}</p>
+          </div></div></article>
+        ))}
+      </div>
+      {CATATAN_KEAHLIAN && <p class="kecil">{CATATAN_KEAHLIAN}</p>}
+    </div></div></section>
+
+    <section id="kontak" style="--p:150"><div><div class="tengah">
+      <h2>Punya ide untuk dibangun?</h2><p>Ceritakan lewat email</p>
+      <a class="email" href={`mailto:${SITUS.email}`}>{awalEmail}<wbr />@{akhirEmail}</a>
+      <Sosial />
+    </div></div></section>
+  </main>
+
+  <div id="kartu" hidden><b></b><small></small></div>
+  <dialog id="detail" aria-labelledby="d-judul">
+    <div class="bilah"><button type="button" class="tombol" id="mundur">Sebelumnya</button><button type="button" class="tombol" id="maju">Berikutnya</button><button type="button" class="tombol" data-tutup>Tutup</button></div>
+    <div id="isi-detail"></div>
+  </dialog>
+  <dialog id="semua" aria-labelledby="s-judul">
+    <div class="bilah"><h2 id="s-judul">Semua karya</h2><button type="button" class="tombol" data-tutup>Tutup</button></div>
+    <KisiKarya daftar={daftar} />
+  </dialog>
+  {daftar.map((k) => <template data-karya={k.id} data-judul={k.data.judul}><RincianKarya karya={k} tingkat="h2" idJudul="d-judul" /></template>)}
+
+  <script type="application/json" id="data-adegan" is:inline set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script>import '../skrip/utama';</script>
+</Dasar>

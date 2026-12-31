@@ -1,0 +1,6 @@
+---
+import { SITUS } from '../data/situs';
+---
+<div class="sosial">
+  {SITUS.sosial.map((s) => <a href={s.url} target="_blank" rel="noopener me">{s.nama}</a>)}
+</div>

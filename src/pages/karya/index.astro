@@ -1,0 +1,11 @@
+---
+import Polos from '../../layouts/Polos.astro';
+import KisiKarya from '../../components/KisiKarya.astro';
+import { semuaKarya } from '../../data/karya';
+const daftar = await semuaKarya();
+---
+<Polos judul="Semua karya" deskripsi="Daftar karya Fajar Heryanto Saputra di bidang frontend dan 3D, database, dan keamanan web">
+  <h1>Semua karya</h1>
+  {daftar.some((k) => k.data.contoh) && <p class="kecil">Sebagian karya di sini masih contoh, bukan proyek klien</p>}
+  <KisiKarya daftar={daftar} />
+</Polos>

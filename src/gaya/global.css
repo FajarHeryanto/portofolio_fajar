@@ -1,0 +1,90 @@
+@font-face { font-family: Onest; font-weight: 100 900; font-display: swap; src: url('@fontsource-variable/onest/files/onest-latin-wght-normal.woff2') format('woff2') }
+:root { color-scheme: dark; --dasar: #050a1f; --muka: #0b1233; --garis: rgb(169 198 255 / .2); --teks: #eef3ff; --dua: #b7c3e6; --tiga: #94a2cc; --aksen: #2f5bff; --tepi: clamp(16px, 2.4vw, 32px) }
+* { box-sizing: border-box; min-width: 0 }
+html { background: var(--dasar) }
+body { margin: 0; min-height: 100vh; background: var(--dasar); color: var(--teks); font: 400 16px/1.5 Onest, system-ui, sans-serif; overflow-x: clip }
+h1, h2, h3, p, dl, dd, ul { margin: 0; padding: 0 } ul { list-style: none }
+h1, h2, h3, b { font-weight: 500 }
+h2 { font-size: clamp(30px, 3.4vw, 52px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance }
+.kecil, small { font-size: 14px; color: var(--dua) }
+#dunia { position: fixed; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .5s }
+.hanya-tanpa3d { display: none } .tanpa3d .hanya-tanpa3d { display: block; margin-bottom: 14px }
+.siap #dunia { opacity: 1 } .siap #dunia.ganti { opacity: 0; transition: none }
+a { color: inherit; text-decoration: none }
+button, summary { font: inherit; color: inherit; cursor: pointer }
+:focus-visible { outline: 2px solid #9db2ff; outline-offset: 3px }
+.tombol { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--garis); border-radius: 10px; background: rgb(11 18 51 / .82); font-size: 15px; font-weight: 500; list-style: none; white-space: nowrap }
+.tombol:hover { background: #17225a } .utama { background: var(--aksen); border-color: transparent; color: #fff } .utama:hover { background: #4a71ff }
+
+header { position: fixed; z-index: 5; inset: 0 0 auto; display: flex; gap: 8px; align-items: center; padding: 20px var(--tepi); pointer-events: none; background: linear-gradient(rgb(5 10 31 / .7), transparent) }
+header > * { pointer-events: auto } .nama { margin-right: auto; font-weight: 500; font-size: 17px; padding: 8px 0 }
+#menu { position: relative } summary::-webkit-details-marker { display: none }
+#menu nav { position: absolute; right: 0; top: 52px; width: 208px; padding: 8px; background: var(--muka); border: 1px solid var(--garis); border-radius: 14px; display: grid }
+#menu nav > * { min-height: 44px; display: flex; align-items: center; padding: 0 12px; border: 0; border-radius: 8px; background: none; text-align: left } #menu nav > :hover { background: #17225a }
+
+#orbit { position: fixed; z-index: 4; right: calc(var(--tepi) - 6px); top: 50%; width: 40px; height: 300px; margin-top: -150px }
+#orbit svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible } #orbit path { fill: none; stroke: var(--garis); stroke-width: 1.5 } #orbit #jejak { stroke: var(--teks); stroke-dasharray: 1; stroke-dashoffset: 1 }
+#orbit a { position: absolute; width: 32px; height: 40px; margin: -20px -16px; display: grid; place-items: center }
+#orbit a::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #6475ad } #orbit a[aria-current]::before { background: var(--aksen); box-shadow: 0 0 0 3px var(--dasar), 0 0 0 4px var(--teks) }
+#orbit a:nth-of-type(1) { left: 34px; top: 6px } #orbit a:nth-of-type(2) { left: 20px; top: 63px } #orbit a:nth-of-type(3) { left: 13px; top: 121px } #orbit a:nth-of-type(4) { left: 13px; top: 179px } #orbit a:nth-of-type(5) { left: 20px; top: 237px } #orbit a:nth-of-type(6) { left: 34px; top: 294px }
+#orbit span { position: absolute; right: 30px; padding: 4px 10px; border-radius: 8px; background: var(--muka); font-size: 14px; white-space: nowrap; opacity: 0; pointer-events: none } #orbit a:is(:hover, :focus-visible) span { opacity: 1 }
+
+section { position: relative; height: calc(var(--p) * 1vh) } section > div { position: sticky; top: 0; height: 100vh; padding: 88px var(--tepi) 32px; pointer-events: none }
+section :is(a, button) { pointer-events: auto }
+.tengah { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; text-align: center; gap: 12px }
+.tengah h1 { font-size: clamp(26px, 5.4vh, 56px); line-height: 1.06; letter-spacing: -.025em; max-width: 8.6em; text-wrap: balance } .tengah p { max-width: 19em; color: var(--dua) } .tengah h2 { max-width: 8em; font-size: clamp(26px, 5vh, 48px) }
+.tengah .email { pointer-events: auto; display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; min-height: 44px; color: var(--teks); font-size: 17px; font-weight: 500; text-decoration: underline; text-decoration-color: var(--aksen); text-underline-offset: 5px } .email:hover { color: #fff; text-decoration-color: currentColor }
+.sosial { display: flex; gap: 8px } .sosial > * { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--garis); border-radius: 10px; font-size: 15px; color: var(--dua) } .sosial > a { pointer-events: auto; background: rgb(11 18 51 / .82); color: var(--teks) } .sosial > a:hover { background: #17225a }
+.pengantar { position: absolute; left: var(--tepi); bottom: 32px; width: 270px; color: var(--teks) } .sudut { position: absolute; right: var(--tepi); bottom: 32px }
+#status { position: absolute; left: 50%; bottom: 32px; transform: translateX(-50%); font-size: 14px; color: var(--dua) }
+i { font-style: normal } .kata { display: inline-block; white-space: nowrap } .huruf { display: inline-block; overflow: hidden; padding: .16em .012em .2em; margin: -.16em -.012em -.2em } .huruf i { display: inline-block; will-change: transform }
+.hanya-pembaca { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap } #peran { min-height: 1.5em } .berganti { white-space: nowrap; font-size: 17px; font-weight: 500; color: #a9bcff }
+.petunjuk { position: absolute; left: var(--tepi, 30px); bottom: 26px; display: flex; align-items: center; gap: 12px; padding: 6px 0; font-size: 14px; color: var(--dua) } .petunjuk::before { content: ''; width: 1px; height: 30px; background: linear-gradient(var(--teks) 40%, transparent 0) 0 -30px / 1px 60px no-repeat, var(--garis) }
+@keyframes naik { from { translate: 0 1.25em } } @keyframes muncul { from { opacity: 0; translate: 0 14px } } @keyframes turun { to { background-position: 0 32px, 0 0 } }
+@media (prefers-reduced-motion: no-preference) {
+  /* teks tampil lebih dulu, tidak menunggu adegan 3D */
+  html:not(.tanpa3d) #pembuka h1:not([aria-label]) { visibility: hidden }
+  .huruf i { animation: naik .9s cubic-bezier(.2, .8, .2, 1) calc(.1s + var(--n) * 38ms) backwards }
+  html:not(.tanpa3d) #peran { animation: muncul .8s ease-out .9s backwards } html:not(.tanpa3d) .pengantar { animation: muncul .9s ease-out 1.2s backwards } html:not(.tanpa3d) #pembuka .sudut, .petunjuk { animation: muncul .9s ease-out 1.5s backwards } .petunjuk::before { animation: turun 1.9s cubic-bezier(.5, 0, .3, 1) infinite }
+}
+.bawah { position: absolute; left: var(--tepi); bottom: 40px; width: min(330px, 80vw) } .bawah p { margin-top: 10px; color: var(--dua) }
+.kiri { position: absolute; left: clamp(20px, 7vw, 120px); top: 50%; translate: 0 -50%; width: min(400px, 34vw) }
+.kiri > p { margin-top: 14px } #daftar-karya p:not(.kecil) { color: #d3dcf5 } .kiri > p:not(.kecil) { font-size: 17px; color: #d3dcf5 } #daftar-karya article { position: absolute; left: var(--tepi); bottom: 32px; width: min(310px, 27vw) } #daftar-karya h2 { margin-top: 6px; font-size: 26px; letter-spacing: -.01em } #daftar-karya p { margin-top: 8px } #daftar-karya .tombol { margin-top: 18px }
+#daftar-keahlian { margin-top: 24px; display: grid; gap: 4px } #daftar-keahlian article { padding: 14px 0; border-top: 1px solid var(--garis); color: var(--tiga); transition: color .4s } .siap #daftar-keahlian article > div { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .5s cubic-bezier(.3, 0, .1, 1), opacity .4s } .siap #daftar-keahlian .aktif > div { grid-template-rows: 1fr; opacity: 1 } #daftar-keahlian article > div > div { overflow: hidden } #daftar-keahlian h3 { font-size: 20px } #daftar-keahlian ul { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 4px } #daftar-keahlian .kecil { color: inherit; margin-top: 4px }
+#daftar-keahlian article.aktif { color: var(--dua) } #daftar-keahlian .aktif h3, #daftar-keahlian .aktif li { color: var(--teks) }
+#label-ahli { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden } #label-ahli span { position: absolute; left: 0; top: 0; margin: -12px 0 0 26px; padding: 2px 10px; border-radius: 7px; background: rgb(11 18 51 / .86); white-space: nowrap; font-size: 14px; color: var(--dua); opacity: 0; text-shadow: 0 1px 4px var(--dasar) } #label-ahli .aktif { color: #fff; font-weight: 500 } #label-ahli span::before { content: ''; position: absolute; right: 100%; top: 50%; width: 26px; height: 1px; background: linear-gradient(90deg, #fff, rgb(255 255 255 / .35)) } #label-ahli span::after { content: ''; position: absolute; left: -30px; top: 50%; width: 7px; height: 7px; margin-top: -3px; border-radius: 50%; background: #fff } #label-ahli .balik { margin-left: -26px; translate: -100% } #label-ahli .balik::before { right: auto; left: 100%; rotate: 180deg } #label-ahli .balik::after { left: auto; right: -30px }
+main { position: relative; z-index: 2 }
+#kartu { position: fixed; z-index: 6; left: 0; top: 0; padding: 10px 14px; background: var(--muka); border: 1px solid var(--garis); border-radius: 10px; pointer-events: none; max-width: 232px } #kartu > * { display: block }
+
+dialog { width: min(1080px, 100% - 32px); max-height: calc(100% - 32px); padding: 20px; border: 1px solid var(--garis); border-radius: 18px; background: var(--muka); color: var(--teks) } dialog::backdrop { background: rgb(3 6 20 / .82) }
+.bilah { display: flex; gap: 8px; align-items: center; margin-bottom: 16px } .bilah > :last-child { margin-left: auto } .bilah h2 { font-size: 28px }
+img { display: block; width: 100%; height: auto; border-radius: 10px } .utama-galeri { max-width: calc(50vh * 16 / 9); margin: 0 auto; aspect-ratio: 16 / 9; object-fit: contain } .pilihan { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px } .pilihan a { border-radius: 8px; opacity: .55 } .pilihan a:is(:hover, :focus-visible, [aria-current=true]) { opacity: 1 } .pilihan [aria-current=true] { box-shadow: 0 0 0 2px var(--muka), 0 0 0 4px var(--aksen) } .pilihan img { border-radius: 8px }
+.rinci { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px 48px; margin: 28px 4px 8px } .rinci p { margin-top: 12px; color: var(--dua) } .rinci .tombol { margin-top: 20px } .rinci .besar { font-size: 19px; color: var(--teks) } dt { font-size: 14px; color: var(--dua) } dd { margin-bottom: 14px }
+.kisi { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px 16px; margin-top: 20px } .kisi a { display: block; border-radius: 10px } .kisi a:hover b { text-decoration: underline; text-underline-offset: 4px } .kisi span { display: flex; justify-content: space-between; gap: 12px; padding-top: 10px } 
+
+@media (max-width: 760px) {
+  #orbit, .petunjuk { display: none } .berganti { font-size: 14px } header .utama { display: none } header { padding-block: 14px } .tombol.sudut { bottom: 20px } .bawah { left: 20px; right: 20px; width: auto }
+  .tengah h1 { font-size: 27px } .tengah p { font-size: 14px; max-width: 13.5em } .tengah h2 { font-size: 25px }
+  .pengantar { bottom: 84px; right: 16px; width: auto; text-align: center; max-width: 330px; margin-inline: auto } .sudut { right: 50%; transform: translateX(50%) } #status { bottom: 160px }
+  #karya { --p: 420 !important } .kiri, #daftar-karya article { left: 20px; right: 20px; width: auto; top: auto; bottom: 28px; translate: none } #daftar-karya p:not(.kecil), .kiri > p:not(.kecil) { font-size: 16px } #daftar-karya p { margin-top: 8px } #daftar-karya .tombol { margin-top: 16px }
+  #daftar-keahlian article { padding: 8px 0 } #daftar-keahlian { margin-top: 12px }
+  :is(.kiri, .bawah, #daftar-karya article)::before { content: ''; position: absolute; z-index: -1; inset: -56px -20px -48px; background: linear-gradient(transparent, rgb(5 10 31 / .86) 64px) } .rinci { grid-template-columns: 1fr } dialog { padding: 14px } .bilah .tombol { padding: 0 13px }
+}
+.tanpa3d #dunia, .tanpa3d #label-ahli, .tanpa3d .petunjuk { display: none } .tanpa3d section { height: auto } .tanpa3d section > div { position: static; height: auto; padding-block: 72px } .tanpa3d :is(.tengah, .kiri, .bawah, .pengantar, .sudut, #status, #daftar-karya article) { position: static; translate: none; transform: none; width: auto; max-width: 720px; place-content: start; justify-items: start; text-align: left } .tanpa3d #daftar-karya { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 24px } .tanpa3d #pembuka p { margin-top: 12px }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important } }
+
+@media (min-width: 761px) { #pembuka .pengantar { bottom: 88px } }
+@media (max-width: 960px) and (max-height: 500px) { html:not(.tanpa3d) #pembuka .pengantar { display: none } }
+
+.tanpa3d body { background: radial-gradient(120vmax 70vmax at 75% 0, #132a86, transparent 70%) no-repeat, var(--dasar) }
+@media (max-width: 760px) { .tengah .email { display: block; max-width: 11.5em; font-size: 15px; line-height: 1.45 } #kontak .tengah { gap: 8px } #kontak h2 { font-size: 22px } .sosial > * { padding: 0 11px; font-size: 14px } }
+
+/* halaman tanpa 3D: karya, daftar karya, 404 */
+.halaman { width: min(1080px, 100% - 2 * var(--tepi)); margin: 0 auto; padding: 116px 0 56px } .halaman h1 { font-size: clamp(30px, 3.4vw, 52px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance } .halaman > p { margin-top: 14px; color: var(--dua) } .halaman > p .tombol { margin-top: 10px }
+.halaman .galeri { max-width: calc(60vh * 16 / 9) } .halaman .utama-galeri { max-width: none } .halaman .kisi { margin-top: 32px }
+.antar-karya { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--garis) }
+.kaki { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: min(1080px, 100% - 2 * var(--tepi)); margin: 0 auto; padding: 0 0 40px }
+.orbit-latar { position: fixed; z-index: 0; right: -30vmax; top: -40vmax; width: 100vmax; fill: none; stroke: var(--garis); stroke-width: 1 }
+@media (max-width: 760px) { .halaman { padding-top: 92px } .halaman + .kaki { padding-bottom: 28px } .antar-karya .tombol { width: 100% } }
+.tanpa3d #pembuka > div { padding-top: 112px }
+.kaki > div:first-child { display: flex; flex-wrap: wrap; gap: 0 24px } .kaki > div:first-child a { padding: 10px 0; text-decoration: underline; text-decoration-color: var(--aksen); text-underline-offset: 5px }
